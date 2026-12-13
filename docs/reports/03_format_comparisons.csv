@@ -1,0 +1,5 @@
+What changes,Cases,Before (s),After (s),Times faster
+"pandas → Spark (same CSV, same question)",1 → 2,4.7,8.0,0.6
+"CSV → Parquet (Spark, same question)",2 → 3,8.0,4.2,1.9
+Partition pruning: all years → one year,3 → 4,4.2,0.8,5.2
+Column pruning: all columns → 2 columns,5 → 6,8.1,1.0,8.1

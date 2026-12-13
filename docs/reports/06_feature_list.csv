@@ -1,0 +1,41 @@
+column,family,% filled
+admissions,current week,77.0
+bed_occupancy,ratios,90.2
+icu_occupancy,ratios,50.0
+adm_lag1,history,76.5
+adm_lag2,history,76.1
+adm_lag4,history,75.3
+occ_lag1,history,89.7
+occ_lag2,history,89.2
+occ_lag4,history,88.1
+adm_roll4,history,96.5
+occ_roll4,history,94.3
+adm_change,history,64.8
+adm_accel,history,57.3
+covid_share,ratios,56.9
+occ_vs_normal,relative level,89.5
+state_admissions,context,100.0
+state_adm_change,context,99.4
+national_admissions,context,100.0
+national_adm_change,context,99.5
+week_of_year,context,100.0
+month,context,100.0
+size_band,hospital profile,100.0
+hospital_subtype,hospital profile,100.0
+is_metro_micro,hospital profile,100.0
+coverage_mean,data quality,100.0
+was_reported,data quality,100.0
+reported_last4,data quality,100.0
+admissions_hidden,data quality,100.0
+y_admissions_h1,target,76.6
+y_occupancy_h1,target,89.7
+y_pressure_h1,target,89.7
+y_admissions_h2,target,76.1
+y_occupancy_h2,target,89.2
+y_pressure_h2,target,89.2
+y_admissions_h4,target,75.3
+y_occupancy_h4,target,88.3
+y_pressure_h4,target,88.3
+y_icu_occupancy_h1,target,49.8
+pressure_now,target,90.2
+zone_now,target,90.2

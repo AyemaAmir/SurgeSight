@@ -1,0 +1,4 @@
+Method,Seconds
+"RDD reduceByKey (map-side combine, like a combiner)",6.9
+RDD groupByKey (no combine: every value is shuffled),4.6
+DataFrame groupBy (Spark SQL optimiser),0.6

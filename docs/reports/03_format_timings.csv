@@ -1,0 +1,7 @@
+Case,First run (s),Best run (s),checked_on
+"1. pandas, CSV",4.7,4.7,2026-12-13
+"2. Spark, CSV",8.0,8.0,2026-12-13
+"3. Spark, Parquet",5.4,4.2,2026-12-13
+"4. Spark, Parquet, year 2022 only",1.4,0.8,2026-12-13
+"5. Spark, Parquet, read all columns",13.5,8.1,2026-12-13
+"6. Spark, Parquet, read 2 columns",1.0,1.0,2026-12-13

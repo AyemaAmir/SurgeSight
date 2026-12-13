@@ -1,0 +1,7 @@
+concept,column,kind,status
+admissions,previous_day_admission_adult_covid_confirmed_7_day_sum,sum,✓ found
+beds_available,inpatient_beds_7_day_avg,avg,✓ found
+beds_used,inpatient_beds_used_7_day_avg,avg,✓ found
+covid_inpatients,total_adult_patients_hospitalized_confirmed_covid_7_day_avg,avg,✓ found
+icu_beds,total_icu_beds_7_day_avg,avg,✓ found
+icu_used,icu_beds_used_7_day_avg,avg,✓ found

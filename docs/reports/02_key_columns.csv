@@ -1,0 +1,4 @@
+Role,Column found,Example value,Other candidates
+Hospital ID,hospital_pk,010001,ccn
+Week,collection_week,2020-07-31,publication_date
+State,state,AL,none
