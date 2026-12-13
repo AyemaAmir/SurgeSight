@@ -1,0 +1,3 @@
+Join,Method in Spark's plan,Best of 2 runs (s)
+Shuffle join (sort-merge),SortMergeJoin,10.5
+Broadcast join,BroadcastHashJoin,4.4

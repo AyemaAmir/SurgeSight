@@ -1,0 +1,95 @@
+column_number,column_name,family,guessed_type,example_value,empty_in_sample_pct,has_minus_999999,negative_values
+1,hospital_pk,Identity / other,code with leading zeros,010001,0.0,False,0
+2,state,Identity / other,text,AL,0.0,False,0
+3,ccn,Identity / other,code with leading zeros,010001,0.0,False,0
+4,hospital_name,Identity / other,text,SOUTHEAST HEALTH MEDICAL CENTER,0.0,False,0
+5,address,Identity / other,text,1108 ROSS CLARK CIRCLE,0.0,False,0
+6,city,Identity / other,text,DOTHAN,0.0,False,0
+7,zip,Identity / other,number,36301,0.0,False,0
+8,hospital_subtype,Identity / other,text,Short Term,0.0,False,0
+9,fips_code,Identity / other,code with leading zeros,01069,0.0,False,0
+10,publication_date,Identity / other,date,2023-06-23,0.0,False,0
+11,collection_week,Identity / other,date,2020-07-31,0.0,False,0
+12,is_metro_micro,Identity / other,true / false,True,0.0,False,0
+13,total_beds_7_day_sum,7-day totals,number,2827,0.0,False,0
+14,all_adult_hospital_beds_7_day_sum,7-day totals,number,2711,0.8,False,0
+15,all_adult_hospital_inpatient_beds_7_day_sum,7-day totals,number,2515,0.8,False,0
+16,inpatient_beds_used_7_day_sum,7-day totals,number,2375,0.0,False,0
+17,all_adult_hospital_inpatient_bed_occupied_7_day_sum,7-day totals,number,2271,0.8,False,0
+18,total_adult_patients_hosp_confirmed_suspected_covid_7d_sum,7-day totals,number,399,0.8,True,51
+19,total_adult_patients_hospitalized_confirmed_covid_7_day_sum,7-day totals,number,398,0.8,True,51
+20,total_pediatric_patients_hosp_confirmed_suspected_covid_7d_sum,7-day totals,number,-999999,1.3,True,75
+21,total_pediatric_patients_hospitalized_confirmed_covid_7_day_sum,7-day totals,number,-999999,1.3,True,35
+22,inpatient_beds_7_day_sum,7-day totals,number,2631,0.0,False,0
+23,total_icu_beds_7_day_sum,7-day totals,number,409,0.0,True,2
+24,total_staffed_adult_icu_beds_7_day_sum,7-day totals,number,226,1.6,True,1
+25,icu_beds_used_7_day_sum,7-day totals,number,300,1.6,True,9
+26,staffed_adult_icu_bed_occupancy_7_day_sum,7-day totals,number,241,1.6,True,9
+27,staffed_icu_adult_patients_confirmed_suspected_covid_7d_sum,7-day totals,number,159,0.8,True,18
+28,staffed_icu_adult_patients_confirmed_covid_7_day_sum,7-day totals,number,120,1.6,True,33
+29,total_patients_hospitalized_confirmed_influenza_7_day_sum,7-day totals,empty,,100.0,False,0
+30,icu_patients_confirmed_influenza_7_day_sum,7-day totals,empty,,100.0,False,0
+31,total_patients_hosp_confirmed_influenza_and_covid_7d_sum,7-day totals,empty,,100.0,False,0
+32,total_beds_7_day_coverage,Coverage (days reported),number,7,0.0,False,0
+33,all_adult_hospital_beds_7_day_coverage,Coverage (days reported),number,7,0.0,False,0
+34,all_adult_hospital_inpatient_beds_7_day_coverage,Coverage (days reported),number,7,0.0,False,0
+35,inpatient_beds_used_7_day_coverage,Coverage (days reported),number,7,0.0,False,0
+36,all_adult_hospital_inpatient_bed_occupied_7_day_coverage,Coverage (days reported),number,7,0.0,False,0
+37,total_adult_patients_hosp_confirmed_suspected_covid_7d_cov,Identity / other,number,7,0.0,False,0
+38,total_adult_patients_hospitalized_confirmed_covid_7_day_coverage,Coverage (days reported),number,7,0.0,False,0
+39,total_pediatric_patients_hosp_confirmed_suspected_covid_7d_cov,Identity / other,number,7,0.0,False,0
+40,total_pediatric_patients_hosp_confirmed_covid_7d_cov,Identity / other,number,7,0.0,False,0
+41,inpatient_beds_7_day_coverage,Coverage (days reported),number,7,0.0,False,0
+42,total_icu_beds_7_day_coverage,Coverage (days reported),number,7,0.0,False,0
+43,total_staffed_adult_icu_beds_7_day_coverage,Coverage (days reported),number,5,0.0,False,0
+44,icu_beds_used_7_day_coverage,Coverage (days reported),number,5,0.0,False,0
+45,staffed_adult_icu_bed_occupancy_7_day_coverage,Coverage (days reported),number,5,0.0,False,0
+46,staffed_icu_adult_patients_confirmed_suspected_covid_7d_cov,Identity / other,number,7,0.0,False,0
+47,staffed_icu_adult_patients_confirmed_covid_7_day_coverage,Coverage (days reported),number,5,0.0,False,0
+48,total_patients_hospitalized_confirmed_influenza_7_day_coverage,Coverage (days reported),number,0,0.0,False,0
+49,icu_patients_confirmed_influenza_7_day_coverage,Coverage (days reported),number,0,0.0,False,0
+50,total_patients_hosp_confirmed_influenza_and_covid_7d_cov,Identity / other,number,0,0.0,False,0
+51,previous_day_admission_adult_covid_confirmed_7_day_sum,7-day totals,number,22,10.4,True,195
+52,previous_day_admission_adult_covid_confirmed_18_19_7_day_sum,7-day totals,number,-999999,8.8,True,39
+53,previous_day_admission_adult_covid_confirmed_20_29_7_day_sum,7-day totals,number,-999999,7.9,True,223
+54,previous_day_admission_adult_covid_confirmed_30_39_7_day_sum,7-day totals,number,-999999,7.2,True,231
+55,previous_day_admission_adult_covid_confirmed_40_49_7_day_sum,7-day totals,number,4,7.1,True,324
+56,previous_day_admission_adult_covid_confirmed_50_59_7_day_sum,7-day totals,number,-999999,5.6,True,345
+57,previous_day_admission_adult_covid_confirmed_60_69_7_day_sum,7-day totals,number,8,5.1,True,340
+58,previous_day_admission_adult_covid_confirmed_70_79_7_day_sum,7-day totals,number,8,4.3,True,310
+59,previous_day_admission_adult_covid_confirmed_80plus_7_day_sum,7-day totals,number,9,5.4,True,324
+60,previous_day_admission_adult_covid_confirmed_unknown_7_day_sum,7-day totals,number,0,9.8,True,8
+61,previous_day_admission_pediatric_covid_confirmed_7_day_sum,7-day totals,number,-999999,1.0,True,42
+62,previous_day_covid_ed_visits_7_day_sum,7-day totals,number,86,2.2,True,61
+63,previous_day_admission_adult_covid_suspected_7_day_sum,7-day totals,number,0,10.4,True,226
+64,previous_day_admission_adult_covid_suspected_18_19_7_day_sum,7-day totals,number,0,8.8,True,46
+65,previous_day_admission_adult_covid_suspected_20_29_7_day_sum,7-day totals,number,0,7.6,True,164
+66,previous_day_admission_adult_covid_suspected_30_39_7_day_sum,7-day totals,number,0,7.4,True,176
+67,previous_day_admission_adult_covid_suspected_40_49_7_day_sum,7-day totals,number,0,6.4,True,205
+68,previous_day_admission_adult_covid_suspected_50_59_7_day_sum,7-day totals,number,0,5.0,True,237
+69,previous_day_admission_adult_covid_suspected_60_69_7_day_sum,7-day totals,number,0,5.0,True,275
+70,previous_day_admission_adult_covid_suspected_70_79_7_day_sum,7-day totals,number,0,5.3,True,265
+71,previous_day_admission_adult_covid_suspected_80plus_7_day_sum,7-day totals,number,0,5.1,True,249
+72,previous_day_admission_adult_covid_suspected_unknown_7_day_sum,7-day totals,number,0,9.9,True,7
+73,previous_day_admission_pediatric_covid_suspected_7_day_sum,7-day totals,number,-999999,1.1,True,62
+74,previous_day_total_ed_visits_7_day_sum,7-day totals,number,916,0.7,False,0
+75,previous_day_admission_influenza_confirmed_7_day_sum,7-day totals,empty,,100.0,False,0
+76,total_beds_7_day_avg,7-day averages,number,403.9,0.0,False,0
+77,all_adult_hospital_beds_7_day_avg,7-day averages,number,387.3,0.8,False,0
+78,all_adult_hospital_inpatient_beds_7_day_avg,7-day averages,number,359.3,0.8,False,0
+79,inpatient_beds_used_7_day_avg,7-day averages,number,339.3,0.0,True,41
+80,all_adult_hospital_inpatient_bed_occupied_7_day_avg,7-day averages,number,324.4,0.8,True,33
+81,total_adult_patients_hosp_confirmed_suspected_covid_7d_avg,7-day averages,number,57.0,0.8,True,292
+82,total_adult_patients_hospitalized_confirmed_covid_7_day_avg,7-day averages,number,56.9,0.8,True,321
+83,total_pediatric_patients_hosp_confirmed_suspected_covid_7d_avg,7-day averages,number,-999999.0,1.3,True,124
+84,total_pediatric_patients_hospitalized_confirmed_covid_7_day_avg,7-day averages,number,-999999.0,1.3,True,56
+85,inpatient_beds_7_day_avg,7-day averages,number,375.9,0.0,False,0
+86,total_icu_beds_7_day_avg,7-day averages,number,58.4,0.0,True,38
+87,total_staffed_adult_icu_beds_7_day_avg,7-day averages,number,45.2,1.6,True,37
+88,icu_beds_used_7_day_avg,7-day averages,number,60.0,1.6,True,96
+89,staffed_adult_icu_bed_occupancy_7_day_avg,7-day averages,number,48.2,1.6,True,96
+90,staffed_icu_adult_patients_confirmed_suspected_covid_7d_avg,7-day averages,number,22.7,0.8,True,245
+91,staffed_icu_adult_patients_confirmed_covid_7_day_avg,7-day averages,number,24.0,1.6,True,256
+92,total_patients_hospitalized_confirmed_influenza_7_day_avg,7-day averages,empty,,100.0,False,0
+93,icu_patients_confirmed_influenza_7_day_avg,7-day averages,empty,,100.0,False,0
+94,total_patients_hosp_confirmed_influenza_and_covid_7d_avg,7-day averages,empty,,100.0,False,0

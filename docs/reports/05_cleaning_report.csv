@@ -1,0 +1,10 @@
+Rule,What is counted,Count,% of cleaned rows
+1. Keep one calendar,rows from other weekdays removed (Sunday kept),774440,
+2. One row per hospital-week,repeated rows removed,0,
+3. Hidden code -999999 → missing,"cells changed, all number columns",5139686,
+3a.  ...of which in weekly admissions,rows,211334,22.87
+4. Negative values → missing,rows with a negative core value,0,0.0
+5. Bed occupancy above 100% → missing,rows,3912,0.42
+6. ICU occupancy above 100% → missing,rows,4912,0.53
+7. Hospital did not report core values,"rows kept, flagged was_reported = 0",275,0.03
+8. Columns dropped (audit decision),columns,5,

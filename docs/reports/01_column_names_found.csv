@@ -1,0 +1,107 @@
+no,column,pandas_type,first_row_value
+1,Hospital Primary Key,int64,390066
+2,Collection Week Date,object,2020-05-17T00:00:00.000
+3,State Code,object,PA
+4,CMS Certification Number ,int64,390066
+5,Hospital Name,object,WELLSPAN GOOD SAMARITAN H
+6,Address,object,252 SOUTH 4TH STREET
+7,City,object,LEBANON
+8,Zip,int64,17042
+9,Hospital Subtype,object,Short Term
+10,FIPS Code,int64,42075
+11,Metro/Micropolitan Area,bool,True
+12,Total Beds 7-day Average,float64,nan
+13,All Adult Hospital Beds 7-day Average,float64,nan
+14,All Adult Hospital Inpatient Beds 7-day Average,float64,nan
+15,Inpatient Beds Used 7-day Average,float64,nan
+16,All Adult Hospital Inpatient Bed Occupied 7-day Average,float64,nan
+17,total_adult_patients_hospitalized_confirmed_and_suspected_covid_7_day_avg,float64,nan
+18,total_adult_patients_hospitalized_confirmed_covid_7_day_avg,float64,nan
+19,total_pediatric_patients_hospitalized_confirmed_and_suspected_covid_7_day_avg,float64,nan
+20,total_pediatric_patients_hospitalized_confirmed_covid_7_day_avg,float64,nan
+21,inpatient_beds_7_day_avg,float64,nan
+22,total_icu_beds_7_day_avg,float64,nan
+23,total_staffed_adult_icu_beds_7_day_avg,float64,nan
+24,icu_beds_used_7_day_avg,float64,nan
+25,staffed_adult_icu_bed_occupancy_7_day_avg,float64,nan
+26,staffed_icu_adult_patients_confirmed_and_suspected_covid_7_day_avg,float64,nan
+27,staffed_icu_adult_patients_confirmed_covid_7_day_avg,float64,nan
+28,total_patients_hospitalized_confirmed_influenza_7_day_avg,float64,nan
+29,icu_patients_confirmed_influenza_7_day_avg,float64,nan
+30,total_patients_hospitalized_confirmed_influenza_and_covid_7_day_avg,float64,nan
+31,total_beds_7_day_sum,float64,nan
+32,all_adult_hospital_beds_7_day_sum,float64,nan
+33,all_adult_hospital_inpatient_beds_7_day_sum,float64,nan
+34,inpatient_beds_used_7_day_sum,float64,nan
+35,all_adult_hospital_inpatient_bed_occupied_7_day_sum,float64,nan
+36,total_adult_patients_hospitalized_confirmed_and_suspected_covid_7_day_sum,float64,nan
+37,total_adult_patients_hospitalized_confirmed_covid_7_day_sum,float64,nan
+38,total_pediatric_patients_hospitalized_confirmed_and_suspected_covid_7_day_sum,float64,nan
+39,total_pediatric_patients_hospitalized_confirmed_covid_7_day_sum,float64,nan
+40,inpatient_beds_7_day_sum,float64,nan
+41,total_icu_beds_7_day_sum,float64,nan
+42,total_staffed_adult_icu_beds_7_day_sum,float64,nan
+43,icu_beds_used_7_day_sum,float64,nan
+44,staffed_adult_icu_bed_occupancy_7_day_sum,float64,nan
+45,staffed_icu_adult_patients_confirmed_and_suspected_covid_7_day_sum,float64,nan
+46,staffed_icu_adult_patients_confirmed_covid_7_day_sum,float64,nan
+47,total_patients_hospitalized_confirmed_influenza_7_day_sum,float64,nan
+48,icu_patients_confirmed_influenza_7_day_sum,float64,nan
+49,total_patients_hospitalized_confirmed_influenza_and_covid_7_day_sum,float64,nan
+50,total_beds_7_day_coverage,int64,0
+51,all_adult_hospital_beds_7_day_coverage,int64,0
+52,all_adult_hospital_inpatient_beds_7_day_coverage,int64,0
+53,inpatient_beds_used_7_day_coverage,int64,0
+54,all_adult_hospital_inpatient_bed_occupied_7_day_coverage,int64,0
+55,total_adult_patients_hospitalized_confirmed_and_suspected_covid_7_day_coverage,int64,0
+56,total_adult_patients_hospitalized_confirmed_covid_7_day_coverage,int64,0
+57,total_pediatric_patients_hospitalized_confirmed_and_suspected_covid_7_day_coverage,int64,0
+58,total_pediatric_patients_hospitalized_confirmed_covid_7_day_coverage,int64,0
+59,inpatient_beds_7_day_coverage,int64,0
+60,total_icu_beds_7_day_coverage,int64,0
+61,total_staffed_adult_icu_beds_7_day_coverage,int64,0
+62,icu_beds_used_7_day_coverage,int64,0
+63,staffed_adult_icu_bed_occupancy_7_day_coverage,int64,0
+64,staffed_icu_adult_patients_confirmed_and_suspected_covid_7_day_coverage,int64,0
+65,staffed_icu_adult_patients_confirmed_covid_7_day_coverage,int64,0
+66,total_patients_hospitalized_confirmed_influenza_7_day_coverage,int64,0
+67,icu_patients_confirmed_influenza_7_day_coverage,int64,0
+68,total_patients_hospitalized_confirmed_influenza_and_covid_7_day_coverage,int64,0
+69,previous_day_admission_adult_covid_confirmed_7_day_sum,float64,nan
+70,previous_day_admission_adult_covid_confirmed_18-19_7_day_sum,float64,nan
+71,previous_day_admission_adult_covid_confirmed_20-29_7_day_sum,float64,nan
+72,previous_day_admission_adult_covid_confirmed_30-39_7_day_sum,float64,nan
+73,previous_day_admission_adult_covid_confirmed_40-49_7_day_sum,float64,nan
+74,previous_day_admission_adult_covid_confirmed_50-59_7_day_sum,float64,nan
+75,previous_day_admission_adult_covid_confirmed_60-69_7_day_sum,float64,nan
+76,previous_day_admission_adult_covid_confirmed_70-79_7_day_sum,float64,nan
+77,previous_day_admission_adult_covid_confirmed_80+_7_day_sum,float64,nan
+78,previous_day_admission_adult_covid_confirmed_unknown_7_day_sum,float64,nan
+79,previous_day_admission_pediatric_covid_confirmed_7_day_sum,float64,nan
+80,previous_day_covid_ED_visits_7_day_sum,float64,nan
+81,previous_day_admission_adult_covid_suspected_7_day_sum,float64,nan
+82,previous_day_admission_adult_covid_suspected_18-19_7_day_sum,float64,nan
+83,previous_day_admission_adult_covid_suspected_20-29_7_day_sum,float64,nan
+84,previous_day_admission_adult_covid_suspected_30-39_7_day_sum,float64,nan
+85,previous_day_admission_adult_covid_suspected_40-49_7_day_sum,float64,nan
+86,previous_day_admission_adult_covid_suspected_50-59_7_day_sum,float64,nan
+87,previous_day_admission_adult_covid_suspected_60-69_7_day_sum,float64,nan
+88,previous_day_admission_adult_covid_suspected_70-79_7_day_sum,float64,nan
+89,previous_day_admission_adult_covid_suspected_80+_7_day_sum,float64,nan
+90,previous_day_admission_adult_covid_suspected_unknown_7_day_sum,float64,nan
+91,previous_day_admission_pediatric_covid_suspected_7_day_sum,float64,nan
+92,previous_day_total_ED_visits_7_day_sum,float64,nan
+93,previous_day_admission_influenza_confirmed_7_day_sum,float64,nan
+94,HHS IDs,object,[C390066-A]
+95,Previous Day Admission Adult COVID Confirmed 7 Day Coverage,int64,0
+96,Previous Day Admission Pediatric COVID Confirmed 7 Day Coverage,int64,0
+97,Previous Day Admission Adult COVID Suspected 7 Day Coverage,int64,0
+98,Previous Day Admission Pediatric COVID Suspected 7 Day Coverage,int64,0
+99,Previous Week Personnel COVID Vaccinated Doses Administered 7 Day,float64,nan
+100,Total Personnel COVID Vaccinated Doses None 7 Day,float64,nan
+101,Total Personnel COVID Vaccinated Doses One 7 Day,float64,nan
+102,Total Personnel COVID Vaccinated Doses All 7 Day,float64,nan
+103,Previous Week Patients COVID Vaccinated Doses One 7 Day,float64,nan
+104,Previous Week Patients COVID Vaccinated Doses All 7 Day,float64,nan
+105,Is Corrected,bool,False
+106,Geocoded Hospital Address,object,POINT (-76.416557988 40.3

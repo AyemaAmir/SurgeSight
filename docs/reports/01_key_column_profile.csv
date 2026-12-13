@@ -1,0 +1,10 @@
+Check,Found,Note
+Data rows,"20,000","2.0% of the ~1,000,000 expected"
+Distinct hospitals,189,
+States / territories,1,expected about 50+
+Distinct weeks,216,
+First to last week,2020-03-08  to  2024-04-21,expected 2020 to 2024
+Rows per hospital (min / median / max),5 / 113 / 135,
+Week date falls on,Sunday (100% of rows),
+Duplicate hospital-week rows,0,should be 0
+Column names standardised,"47 changed, 0 duplicates",stray spaces in: ['CMS Certification Number ']

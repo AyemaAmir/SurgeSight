@@ -1,0 +1,4 @@
+ID shape,hospitals,example
+6 digits,5104,010007
+5 digits (a leading zero may have been lost),760,10021
+contains letters,92,04T014

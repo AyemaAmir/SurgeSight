@@ -245,3 +245,20 @@ secrets.toml
 
 # Local configuration
 config.local.yaml
+
+# --- SurgeSight rules: never commit data or models ---
+data/
+*.csv
+*.parquet
+*.xlsx
+*.zip
+*.gz
+!docs/**/*.csv
+models/
+*.pkl
+*.joblib
+spark-warehouse/
+metastore_db/
+derby.log
+*.crc
+.env

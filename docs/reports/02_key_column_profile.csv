@@ -1,0 +1,12 @@
+Check,Found,Note
+Data rows,"1,698,334","the brief says ~1,000,000"
+Distinct hospitals,"5,956",
+States / territories,56,
+Distinct week dates,336,about 186 if there were exactly one date per week
+First to last date,2020-07-31  to  2024-02-18,the brief says 2020 to 2024
+Most common weekday,Sunday (54% of rows),the other rows fall on other days
+Dates that could not be read,0,should be 0
+Rows per hospital (min / median / max),1 / 336 / 336,
+Repeated hospital-week rows,0 (0.00%),"should be 0, decided in cleaning"
+Hospital IDs that are not plain digits,"5,839","read IDs as text, not numbers"
+pandas read time (3 columns),6.2 s,baseline for the Spark comparison
