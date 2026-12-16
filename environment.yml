@@ -1,0 +1,13 @@
+# Laptop setup (Mac, Linux or Windows): conda env create -f environment.yml
+# On Colab, Java and the OpenMP library are already there: pip install -r requirements.txt is enough.
+name: surgesight
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.12
+  - openjdk=17          # Spark 4 needs Java 17
+  - llvm-openmp         # LightGBM needs it on a Mac
+  - pip
+  - pip:
+      - -r requirements.txt

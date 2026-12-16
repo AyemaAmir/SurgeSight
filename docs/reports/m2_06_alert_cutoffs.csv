@@ -1,0 +1,10 @@
+h,hospitals,cutoff
+1,All hospitals,0.4638
+1,Not under pressure now,0.2467
+1,Quiet for 4 weeks or more,0.1466
+2,All hospitals,0.4833
+2,Not under pressure now,0.2525
+2,Quiet for 4 weeks or more,0.1519
+4,All hospitals,0.5050
+4,Not under pressure now,0.2920
+4,Quiet for 4 weeks or more,0.1819

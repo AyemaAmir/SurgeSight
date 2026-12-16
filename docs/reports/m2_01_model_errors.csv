@@ -1,0 +1,37 @@
+target,stage,h,model,forecasts,mae,wape,bias_pct,better_than_simple_guess_pct,wape_not_hidden
+admissions,test,1,Same as this week,161313,1.7443,46.1424,-1.6281,0.0000,42.8319
+admissions,test,1,4-week average,161313,1.7487,46.2594,-4.6863,-0.2535,43.2006
+admissions,test,1,LightGBM,161313,1.5155,40.0893,-9.2859,13.1183,37.1607
+admissions,test,2,Same as this week,156359,1.9650,50.9842,-3.5082,0.0000,47.8540
+admissions,test,2,4-week average,156359,1.9707,51.1302,-6.8669,-0.2864,48.2959
+admissions,test,2,LightGBM,156359,1.7095,44.3531,-8.2031,13.0062,41.0257
+admissions,test,4,Same as this week,146474,2.3649,59.1489,-7.4369,0.0000,56.2339
+admissions,test,4,4-week average,146474,2.3438,58.6214,-11.9689,0.8918,56.0393
+admissions,test,4,LightGBM,146474,2.0749,51.8950,-8.2120,12.2637,48.5546
+admissions,validation,1,Same as this week,252489,1.9788,41.0055,2.5014,0.0000,37.7415
+admissions,validation,1,4-week average,252489,2.0038,41.5227,5.6210,-1.2615,38.1251
+admissions,validation,1,LightGBM,252489,1.7065,35.3613,-3.2026,13.7643,32.8293
+admissions,validation,2,Same as this week,247352,2.2090,46.3926,5.4694,0.0000,42.9325
+admissions,validation,2,4-week average,247352,2.2416,47.0777,8.6550,-1.4769,43.4834
+admissions,validation,2,LightGBM,247352,1.9199,40.3223,1.8945,13.0845,37.2775
+admissions,validation,4,Same as this week,237139,2.6129,56.6698,12.2926,0.0000,52.7804
+admissions,validation,4,4-week average,237139,2.6635,57.7656,15.6237,-1.9335,53.5397
+admissions,validation,4,LightGBM,237139,2.3298,50.5299,12.6334,10.8346,45.9076
+occupancy,test,1,Same as this week,145444,0.0494,7.6061,-0.5727,0.0000,
+occupancy,test,1,4-week average,145444,0.0493,7.5787,-0.5285,0.3598,
+occupancy,test,1,LightGBM,145444,0.0429,6.5997,-0.3846,13.2311,
+occupancy,test,2,Same as this week,141009,0.0611,9.3944,-0.8652,0.0000,
+occupancy,test,2,4-week average,141009,0.0547,8.4179,-0.7553,10.3941,
+occupancy,test,2,LightGBM,141009,0.0502,7.7188,-0.1763,17.8364,
+occupancy,test,4,Same as this week,132155,0.0675,10.3708,-1.2885,0.0000,
+occupancy,test,4,4-week average,132155,0.0598,9.1894,-1.2110,11.3914,
+occupancy,test,4,LightGBM,132155,0.0551,8.4635,0.3070,18.3904,
+occupancy,validation,1,Same as this week,228283,0.0493,7.4862,-0.3218,0.0000,
+occupancy,validation,1,4-week average,228283,0.0493,7.4885,0.0009,-0.0303,
+occupancy,validation,1,LightGBM,228283,0.0433,6.5727,-0.0958,12.2020,
+occupancy,validation,2,Same as this week,223678,0.0609,9.2586,-0.4104,0.0000,
+occupancy,validation,2,4-week average,223678,0.0548,8.3227,0.0099,10.1083,
+occupancy,validation,2,LightGBM,223678,0.0509,7.7351,0.1551,16.4547,
+occupancy,validation,4,Same as this week,214519,0.0672,10.2170,-0.3186,0.0000,
+occupancy,validation,4,4-week average,214519,0.0599,9.1035,0.1351,10.8988,
+occupancy,validation,4,LightGBM,214519,0.0566,8.6038,0.9564,15.7897,

@@ -1,0 +1,13 @@
+variant,target,wape,bias_pct,wape_not_hidden,average_guess_when_really_1_to_3,error_added_points
+Full cleaning (ours),admissions,40.0893,-9.2859,37.1607,1.8407,0.0000
+Hidden counts left blank,admissions,43.4443,-7.5258,33.1589,1.7684,3.3549
+Hidden counts set to 0,admissions,45.5939,-23.1674,36.9631,0.7665,5.5046
+Occupancy above 100% kept,admissions,40.0917,-9.2748,37.1305,1.8432,0.0024
+No cleaning of -999999,admissions,1681.5406,1603.1605,1500.7042,55.0899,1641.4513
+Without the reporting-quality clues,admissions,40.0578,-9.0641,37.0533,1.8439,-0.0315
+Full cleaning (ours),occupancy,6.5997,-0.3846,,,0.0000
+Hidden counts left blank,occupancy,6.5993,-0.3155,,,-0.0004
+Hidden counts set to 0,occupancy,6.6024,-0.3490,,,0.0027
+Occupancy above 100% kept,occupancy,6.6020,-0.3619,,,0.0023
+No cleaning of -999999,occupancy,8.1020,-1.9132,,,1.5023
+Without the reporting-quality clues,occupancy,6.5979,-0.3964,,,-0.0018

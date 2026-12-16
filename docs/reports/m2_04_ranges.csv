@@ -1,0 +1,25 @@
+target,stage,h,range,coverage_pct,average_width,pinball_10,pinball_90
+admissions,test,1,model's own,82.3405,4.8201,0.2652,0.4328
+admissions,test,1,corrected,82.3405,4.8201,0.2652,0.4328
+admissions,test,2,model's own,83.2168,5.5500,0.2929,0.5091
+admissions,test,2,corrected,83.2168,5.5500,0.2929,0.5091
+admissions,test,4,model's own,81.5653,7.3813,0.3339,0.6673
+admissions,test,4,corrected,81.9715,7.3954,0.3339,0.6676
+admissions,validation,1,model's own,82.9258,5.1373,0.2801,0.4436
+admissions,validation,1,corrected,82.9258,5.1373,0.2801,0.4436
+admissions,validation,2,model's own,84.6972,6.1360,0.3136,0.5362
+admissions,validation,2,corrected,84.6972,6.1360,0.3136,0.5362
+admissions,validation,4,model's own,79.7531,8.3865,0.3770,0.7536
+admissions,validation,4,corrected,79.3152,8.3509,0.3780,0.7532
+occupancy,test,1,model's own,79.7515,0.1334,0.0099,0.0097
+occupancy,test,1,corrected,80.2225,0.1342,0.0099,0.0097
+occupancy,test,2,model's own,80.1136,0.1573,0.0117,0.0114
+occupancy,test,2,corrected,80.5605,0.1582,0.0117,0.0114
+occupancy,test,4,model's own,81.6025,0.1794,0.0131,0.0128
+occupancy,test,4,corrected,82.0998,0.1809,0.0130,0.0128
+occupancy,validation,1,model's own,79.2449,0.1346,0.0101,0.0099
+occupancy,validation,1,corrected,79.4309,0.1349,0.0101,0.0099
+occupancy,validation,2,model's own,79.4273,0.1586,0.0121,0.0116
+occupancy,validation,2,corrected,79.8477,0.1595,0.0121,0.0116
+occupancy,validation,4,model's own,78.7664,0.1734,0.0137,0.0131
+occupancy,validation,4,corrected,79.6397,0.1753,0.0137,0.0131

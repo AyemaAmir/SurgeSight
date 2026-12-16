@@ -1,0 +1,37 @@
+h,hospitals,alert,hospital_weeks,pressure_rate,alerts,pressure_weeks,hits,precision,recall,f1,cutoff,pr_auc,brier
+1,All hospitals,Simple rule: under pressure now,145444,0.2479,35713,36058,31248,0.8750,0.8666,0.8708,,,
+1,All hospitals,Simple rule: nearly full now,145444,0.2479,36062,36058,31408,0.8709,0.8710,0.8710,0.8482,0.9326,
+1,All hospitals,Forecast at or above 85%,145444,0.2479,34396,36058,31108,0.9044,0.8627,0.8831,,,
+1,All hospitals,Alert model,145444,0.2479,35680,36058,31746,0.8897,0.8804,0.8851,0.4638,0.9582,0.0410
+1,Not under pressure now,Simple rule: under pressure now,109731,0.0438,0,4810,0,,0.0000,0.0000,,,
+1,Not under pressure now,Simple rule: nearly full now,109731,0.0438,8163,4810,2599,0.3184,0.5403,0.4007,0.8129,0.3155,
+1,Not under pressure now,Forecast at or above 85%,109731,0.0438,1213,4810,811,0.6686,0.1686,0.2693,,,
+1,Not under pressure now,Alert model,109731,0.0438,5995,4810,2626,0.4380,0.5459,0.4861,0.2467,0.4800,0.0295
+1,Quiet for 4 weeks or more,Simple rule: under pressure now,100416,0.0198,0,1990,0,,0.0000,0.0000,,,
+1,Quiet for 4 weeks or more,Simple rule: nearly full now,100416,0.0198,3656,1990,712,0.1947,0.3578,0.2522,0.8159,0.1631,
+1,Quiet for 4 weeks or more,Forecast at or above 85%,100416,0.0198,68,1990,33,0.4853,0.0166,0.0321,,,
+1,Quiet for 4 weeks or more,Alert model,100416,0.0198,3254,1990,861,0.2646,0.4327,0.3284,0.1466,0.2543,0.0165
+2,All hospitals,Simple rule: under pressure now,141009,0.2485,34492,35039,29246,0.8479,0.8347,0.8412,,,
+2,All hospitals,Simple rule: nearly full now,141009,0.2485,35465,35039,29696,0.8373,0.8475,0.8424,0.8451,0.9013,
+2,All hospitals,Forecast at or above 85%,141009,0.2485,33206,35039,29454,0.8870,0.8406,0.8632,,,
+2,All hospitals,Alert model,141009,0.2485,33778,35039,29704,0.8794,0.8477,0.8633,0.4833,0.9413,0.0487
+2,Not under pressure now,Simple rule: under pressure now,106517,0.0544,0,5793,0,,0.0000,0.0000,,,
+2,Not under pressure now,Simple rule: nearly full now,106517,0.0544,9554,5793,3008,0.3148,0.5192,0.3920,0.8051,0.3072,
+2,Not under pressure now,Forecast at or above 85%,106517,0.0544,1996,5793,1366,0.6844,0.2358,0.3508,,,
+2,Not under pressure now,Alert model,106517,0.0544,7244,5793,3279,0.4527,0.5660,0.5030,0.2525,0.5044,0.0356
+2,Quiet for 4 weeks or more,Simple rule: under pressure now,97534,0.0258,0,2512,0,,0.0000,0.0000,,,
+2,Quiet for 4 weeks or more,Simple rule: nearly full now,97534,0.0258,3671,2512,719,0.1959,0.2862,0.2326,0.8151,0.1468,
+2,Quiet for 4 weeks or more,Forecast at or above 85%,97534,0.0258,132,2512,60,0.4545,0.0239,0.0454,,,
+2,Quiet for 4 weeks or more,Alert model,97534,0.0258,4273,2512,1116,0.2612,0.4443,0.3290,0.1519,0.2507,0.0215
+4,All hospitals,Simple rule: under pressure now,132155,0.2496,31980,32984,26669,0.8339,0.8085,0.8210,,,
+4,All hospitals,Simple rule: nearly full now,132155,0.2496,32582,32984,26973,0.8278,0.8178,0.8228,0.8467,0.8789,
+4,All hospitals,Forecast at or above 85%,132155,0.2496,31369,32984,27212,0.8675,0.8250,0.8457,,,
+4,All hospitals,Alert model,132155,0.2496,31742,32984,27339,0.8613,0.8289,0.8448,0.5050,0.9240,0.0554
+4,Not under pressure now,Simple rule: under pressure now,100175,0.0630,0,6315,0,,0.0000,0.0000,,,
+4,Not under pressure now,Simple rule: nearly full now,100175,0.0630,8993,6315,3109,0.3457,0.4923,0.4062,0.8047,0.3270,
+4,Not under pressure now,Forecast at or above 85%,100175,0.0630,2379,6315,1542,0.6482,0.2442,0.3547,,,
+4,Not under pressure now,Alert model,100175,0.0630,7451,6315,3434,0.4609,0.5438,0.4989,0.2920,0.4879,0.0418
+4,Quiet for 4 weeks or more,Simple rule: under pressure now,91907,0.0326,0,2995,0,,0.0000,0.0000,,,
+4,Quiet for 4 weeks or more,Simple rule: nearly full now,91907,0.0326,4236,2995,939,0.2217,0.3135,0.2597,0.8094,0.1713,
+4,Quiet for 4 weeks or more,Forecast at or above 85%,91907,0.0326,225,2995,110,0.4889,0.0367,0.0683,,,
+4,Quiet for 4 weeks or more,Alert model,91907,0.0326,5217,2995,1363,0.2613,0.4551,0.3320,0.1819,0.2517,0.0271
