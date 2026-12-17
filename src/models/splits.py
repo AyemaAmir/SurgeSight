@@ -41,3 +41,16 @@ def validation_rounds():
 
 def test_rounds(last_week):
     return make_rounds(TEST_ORIGINS, pd.Timestamp(last_week) + pd.Timedelta(weeks=1), "test ")
+
+
+def split_table(df, rounds, targets, horizons):
+    """How many rows each round trains on and scores. A row counts only if its answer is known."""
+    rows = []
+    for target in targets:
+        for h in horizons:
+            known = df[f"y_{target}_h{h}"].notna()
+            for r, stage, limit in rounds:
+                rows.append({"target": target, "h": h, "stage": stage, "round": r.name, "first_week": r.origin.date(),
+                             "training_rows": int((r.train_mask(df["week"], h) & known).sum()),
+                             "scored_rows": int((r.test_mask(df["week"], h, limit) & known).sum())})
+    return pd.DataFrame(rows)

@@ -1,0 +1,39 @@
+task,h,model,measure,score,train_seconds
+occupancy,1,LightGBM,WAPE,6.5771,33.0000
+occupancy,1,"XGBoost, same size",WAPE,6.5911,49.0000
+occupancy,1,"XGBoost, deeper and longer",WAPE,6.5606,86.0000
+occupancy,1,"CatBoost, depth 6",WAPE,6.5880,215.0000
+occupancy,1,"CatBoost, depth 8 and longer",WAPE,6.5758,554.0000
+occupancy,1,Average of LightGBM and XGBoost,WAPE,6.5585,
+occupancy,1,Average of LightGBM and CatBoost,WAPE,6.5621,
+occupancy,1,Average of all three,WAPE,6.5531,
+admissions,1,LightGBM,WAPE,35.5594,35.0000
+admissions,1,"XGBoost, same size",WAPE,36.7411,47.0000
+admissions,1,"XGBoost, deeper and longer",WAPE,36.4447,66.0000
+admissions,1,"CatBoost, depth 6",WAPE,35.8633,234.0000
+admissions,1,"CatBoost, depth 8 and longer",WAPE,35.5499,587.0000
+admissions,1,Average of LightGBM and XGBoost,WAPE,35.9415,
+admissions,1,Average of LightGBM and CatBoost,WAPE,35.4687,
+admissions,1,Average of all three,WAPE,35.7399,
+occupancy,4,LightGBM,WAPE,8.6046,32.0000
+occupancy,4,"XGBoost, same size",WAPE,8.6355,47.0000
+occupancy,4,"XGBoost, deeper and longer",WAPE,8.6384,84.0000
+occupancy,4,"CatBoost, depth 6",WAPE,8.6128,208.0000
+occupancy,4,"CatBoost, depth 8 and longer",WAPE,8.6378,533.0000
+occupancy,4,Average of LightGBM and XGBoost,WAPE,8.6105,
+occupancy,4,Average of LightGBM and CatBoost,WAPE,8.5879,
+occupancy,4,Average of all three,WAPE,8.5950,
+admissions,4,LightGBM,WAPE,52.1173,34.0000
+admissions,4,"XGBoost, same size",WAPE,53.3309,43.0000
+admissions,4,"XGBoost, deeper and longer",WAPE,53.3492,60.0000
+admissions,4,"CatBoost, depth 6",WAPE,51.6837,222.0000
+admissions,4,"CatBoost, depth 8 and longer",WAPE,52.8706,559.0000
+admissions,4,Average of LightGBM and XGBoost,WAPE,52.6472,
+admissions,4,Average of LightGBM and CatBoost,WAPE,51.7809,
+admissions,4,Average of all three,WAPE,52.2319,
+"alerts, not under pressure now",1,LightGBM,PR-AUC,0.4548,29.0000
+"alerts, not under pressure now",1,"XGBoost, same size",PR-AUC,0.4576,41.0000
+"alerts, not under pressure now",1,"CatBoost, depth 8 and longer",PR-AUC,0.4511,562.0000
+"alerts, not under pressure now",1,Average of LightGBM and XGBoost,PR-AUC,0.4579,
+"alerts, not under pressure now",1,Average of LightGBM and CatBoost,PR-AUC,0.4588,
+"alerts, not under pressure now",1,Average of all three,PR-AUC,0.4605,

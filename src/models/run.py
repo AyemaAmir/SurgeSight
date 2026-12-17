@@ -2,6 +2,7 @@
 
     python -m src.models.run all                 # everything, in order
     python -m src.models.run forecast alerts     # only these steps
+    python -m src.models.run rivals              # XGBoost and CatBoost; over an hour, so not part of "all"
 
 Every step reads files written by earlier steps, so any step can be repeated on its own.
 """
@@ -62,11 +63,22 @@ def step_tune():
     report(tuning_table(df, rounds, log), "02_tuning")
 
 
+def step_rivals():
+    """XGBoost and CatBoost against LightGBM, on validation rounds only."""
+    from src.models import rivals
+    df = load_forecast_table(TABLE)
+    rounds = [r for r in all_rounds(df) if r[1] == "validation"]
+    tables = [rivals.forecast_rivals(df, rounds, target, h, log=log) for target, h in rivals.TASKS]
+    report(pd.concat([*tables, rivals.alert_rivals(df, rounds, log=log)], ignore_index=True), "10_model_choice")
+
+
 def step_forecast():
     """Rolling-origin forecasts with ranges, for both targets and all horizons."""
     from src.models.intervals import calibrate
+    from src.models.splits import split_table
     df = load_forecast_table(TABLE)
     rounds = all_rounds(df)
+    report(split_table(df, rounds, TARGETS, HORIZONS), "00_split")
     errors, by_round, ranges = [], [], []
     for target in TARGETS:
         p = rolling_forecasts(df, target, rounds, log=log)
@@ -228,7 +240,8 @@ def step_figures():
 
 STEPS = {"features": step_features, "tune": step_tune, "forecast": step_forecast, "benchmarks": step_benchmarks,
          "alerts": step_alerts, "scorecard": step_scorecard, "errors": step_errors, "explain": step_explain,
-         "quality": step_quality, "serving": step_serving, "figures": step_figures}
+         "quality": step_quality, "serving": step_serving, "figures": step_figures, "rivals": step_rivals}
+ONLY_BY_NAME = {"rivals"}                        # slow, and nothing else needs its result
 
 
 def main():
@@ -239,7 +252,7 @@ def main():
         raise SystemExit(f"No data at {paths.DATA_ROOT}. Set SURGESIGHT_DATA to the SurgeSight_Data folder.")
     paths.MODEL_OUTPUTS.mkdir(parents=True, exist_ok=True)
     took = {}
-    for name in (STEPS if "all" in chosen else chosen):
+    for name in ([s for s in STEPS if s not in ONLY_BY_NAME] if "all" in chosen else chosen):
         log(f"=== {name}: {(STEPS[name].__doc__ or 'draw the figures').strip()}")
         start = time.time()
         STEPS[name]()

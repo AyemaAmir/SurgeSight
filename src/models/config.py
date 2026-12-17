@@ -8,7 +8,7 @@ TARGETS = ("admissions", "occupancy")
 QUANTILES = (0.1, 0.5, 0.9)                  # low, middle, high; the middle one is the forecast
 COVERAGE_GOAL = QUANTILES[-1] - QUANTILES[0]  # the range should hold 80% of real values
 
-# LightGBM settings. Bigger or slower models were tried on the validation rounds and gained under 0.3% of the error
+# LightGBM settings. Bigger or slower models were tried on the validation rounds and gained under 0.5% of the error
 # (docs/reports/m2_02_tuning.csv), so the smaller, faster setting stays.
 LGBM = {
     "n_estimators": 250, "learning_rate": 0.05, "num_leaves": 63, "min_child_samples": 100,

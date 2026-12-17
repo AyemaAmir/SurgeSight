@@ -80,3 +80,23 @@ def test_an_overflowing_hospital_is_full_not_unknown(spark, cleaned):
     got = table[(table["hospital_pk"] == "000002") & (table["week"] == pd.Timestamp(changed.loc[row, "week"]))]
     assert got["bed_occupancy"].isna().all() and got["occ_last"].iloc[0] == 1.0
     assert quiet_lately(got).iloc[0] == 0
+
+
+def test_rivals_are_scored_on_the_same_rows(table):
+    from src.models import rivals
+    r = Round("t", pd.Timestamp("2023-03-05"), pd.Timestamp("2023-05-07"))
+    rounds, quiet = [(r, "validation", None)], lambda message: None
+    small = {name: lambda make=make: make().set_params(n_estimators=5) for name, make in rivals.REGRESSORS.items()}
+    result = rivals.forecast_rivals(table, rounds, "occupancy", 1, small, quiet).set_index("model")
+    assert len(result) == len(rivals.REGRESSORS) + 3 and np.isfinite(result["score"]).all()
+    small = {name: lambda make=make: make().set_params(n_estimators=5) for name, make in rivals.CLASSIFIERS.items()}
+    assert rivals.alert_rivals(table, rounds, small, quiet)["score"].between(0, 1).all()
+
+
+def test_split_table_counts_only_known_answers(table):
+    from src.models.splits import split_table
+    r = Round("t", pd.Timestamp("2023-03-05"), pd.Timestamp("2023-05-07"))
+    got = split_table(table, [(r, "test", None)], ["occupancy"], [1]).iloc[0]
+    known = table[table["y_occupancy_h1"].notna()]
+    assert got["training_rows"] == (known["week"] < "2023-02-26").sum()
+    assert got["scored_rows"] == ((known["week"] >= "2023-03-05") & (known["week"] < "2023-05-07")).sum()

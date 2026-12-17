@@ -17,7 +17,7 @@ The data is not in Git. Put the shared `SurgeSight_Data` folder next to this rep
 ```bash
 conda env create -f environment.yml      # Python 3.12, Java 17 and the packages
 conda activate surgesight
-pytest                                   # about 20 seconds, uses made-up data only
+pytest                                   # under a minute, uses made-up data only
 ```
 
 On Google Colab, Java is already there: `pip install -r requirements.txt` is enough, and the Drive folder is found
@@ -41,6 +41,7 @@ python -m src.models.run scorecard figures    # or only the steps you name
 | `quality` | Re-trains with one cleaning decision changed at a time |
 | `serving` | Forecasts from the last week in the data, and small files for the app |
 | `figures` | Charts in `docs/figures` |
+| `rivals` | XGBoost and CatBoost against LightGBM. Over an hour, so it is not part of `all` |
 
 Small result tables are written to `docs/reports/m2_*.csv`. Large files go to the data folder
 (`07_Model_Outputs`, `08_Serving_Layer`), never to Git.
