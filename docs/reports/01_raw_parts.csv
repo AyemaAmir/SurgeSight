@@ -1,0 +1,14 @@
+Part,Size (MB),Data rows,Columns,Fingerprint (first 16)
+hospital_data_part_1.csv,40.0,86140,128,bf51ab046c54a132
+hospital_data_part_2.csv,40.0,86238,128,88a94281efe57ff3
+hospital_data_part_3.csv,40.0,86074,128,9aa28f7cce4f59c9
+hospital_data_part_4.csv,40.0,86096,128,ba080b012f9d7d5b
+hospital_data_part_5.csv,40.0,85885,128,8b599eb4b6f215f6
+hospital_data_part_6.csv,40.0,85978,128,6ca84ce1fa60b86f
+hospital_data_part_7.csv,40.0,86292,128,1b5102a89d496704
+hospital_data_part_8.csv,40.0,86162,128,d64e5ea2c3fc6737
+hospital_data_part_9.csv,40.0,88845,128,9c238a826e12b7f2
+hospital_data_part_10.csv,40.0,88970,128,cae7ece494d65aca
+hospital_data_part_11.csv,40.0,85722,128,aeacce07310c034f
+hospital_data_part_12.csv,40.0,85630,128,e93be902e170772e
+hospital_data_part_13.csv,3.5,7374,128,6e6241b04197a1b9

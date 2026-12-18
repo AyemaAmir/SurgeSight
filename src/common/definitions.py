@@ -5,11 +5,13 @@ Change a value here only after looking at the section 04 outputs, and tell the t
 
 HIDDEN_CODE = -999999            # the file's code for a small count (1 to 3) hidden for privacy
 
-# Which weekly calendar to keep (cell 04.3 shows both calendars). "Sunday" = weeks run Sunday to Saturday.
+# Every row is labelled with the Sunday nearest to its date (its "week"). If one hospital has two rows for the
+# same week (two calendars, cell 04.3), the row dated on this weekday is kept. "Sunday" = weeks run Sunday to Saturday.
 CALENDAR_DAY = "Sunday"
+FIRST_SUNDAY = "2020-01-05"      # week labels and week numbers count from this Sunday
 
-# Bed pressure: occupancy at or above this share of beds. 85% is a commonly used level;
-# a source still has to be cited in the report. 80% and 90% are tested as checks.
+# Bed pressure: occupancy at or above this share of beds. Bagust et al. (1999, BMJ): risks appear above about 85%,
+# regular shortages at 90% or more. 80% and 90% are tested as checks.
 PRESSURE_THRESHOLD = 0.85
 ZONES = [(0.80, "Normal"), (0.85, "Watch"), (0.90, "Pressure"), (float("inf"), "Severe")]
 
