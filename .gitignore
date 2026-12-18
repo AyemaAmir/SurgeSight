@@ -262,3 +262,6 @@ metastore_db/
 derby.log
 *.crc
 .env
+
+# The models/ rule above is for saved model files; this folder is code
+!src/models/

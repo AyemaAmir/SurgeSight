@@ -1,0 +1,7 @@
+target,model,what,rows,seconds
+admissions,ETS per hospital,"509 hospitals x 3 rounds, Spark",45544,9.4499
+admissions,Spark MLlib GBT,"training, 3 rounds",2429393,129.4724
+admissions,LightGBM,"training, 3 rounds",2429393,60.2070
+occupancy,ETS per hospital,"509 hospitals x 3 rounds, Spark",40616,11.7232
+occupancy,Spark MLlib GBT,"training, 3 rounds",2194206,120.0293
+occupancy,LightGBM,"training, 3 rounds",2194206,32.2117

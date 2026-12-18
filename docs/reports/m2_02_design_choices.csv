@@ -1,0 +1,32 @@
+target,h,option,wape,bias_pct,simple_guess_wape
+admissions,1,"one view, every clue",36.2999,-1.0394,41.0055
+admissions,1,"one view, no calendar",35.7099,-2.9722,41.0055
+admissions,1,"one view, no calendar, no national or state totals",36.1445,-1.6661,41.0055
+admissions,1,final choice without the recovered and extra columns,35.3215,-3.2108,41.0055
+admissions,1,final choice,35.3613,-3.2026,41.0055
+admissions,2,"one view, every clue",44.3491,9.1590,46.3926
+admissions,2,"one view, no calendar",40.8934,2.3632,46.3926
+admissions,2,"one view, no calendar, no national or state totals",41.2536,2.1584,46.3926
+admissions,2,final choice without the recovered and extra columns,40.4288,2.1592,46.3926
+admissions,2,final choice,40.3223,1.8945,46.3926
+admissions,4,"one view, every clue",69.4771,40.7566,56.6698
+admissions,4,"one view, no calendar",57.2098,21.9932,56.6698
+admissions,4,"one view, no calendar, no national or state totals",52.7625,14.1096,56.6698
+admissions,4,final choice without the recovered and extra columns,51.4666,14.6189,56.6698
+admissions,4,final choice,50.5299,12.6334,56.6698
+admissions,4,"final choice, but believing the full change",52.1750,13.6554,56.6698
+occupancy,1,"one view, every clue",6.5727,-0.0958,7.4862
+occupancy,1,"one view, no calendar",6.6196,-0.0491,7.4862
+occupancy,1,"one view, no calendar, no national or state totals",6.6018,0.1268,7.4862
+occupancy,1,final choice without the recovered and extra columns,6.5811,-0.1022,7.4862
+occupancy,1,final choice,6.5727,-0.0958,7.4862
+occupancy,2,"one view, every clue",7.7351,0.1551,9.2586
+occupancy,2,"one view, no calendar",7.7800,0.1901,9.2586
+occupancy,2,"one view, no calendar, no national or state totals",7.7658,0.3928,9.2586
+occupancy,2,final choice without the recovered and extra columns,7.7489,0.1458,9.2586
+occupancy,2,final choice,7.7351,0.1551,9.2586
+occupancy,4,"one view, every clue",8.6038,0.9564,10.2170
+occupancy,4,"one view, no calendar",8.6363,0.8898,10.2170
+occupancy,4,"one view, no calendar, no national or state totals",8.6250,0.9245,10.2170
+occupancy,4,final choice without the recovered and extra columns,8.6052,0.9770,10.2170
+occupancy,4,final choice,8.6038,0.9564,10.2170
