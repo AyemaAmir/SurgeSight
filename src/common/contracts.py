@@ -23,7 +23,7 @@ def check_contract(df, contract, name):
 
 DESCRIPTIONS = {
     "hospital_pk": "Hospital ID (text: keeps leading zeros and letters)",
-    "week": "First day (Sunday) of the 7-day collection week",
+    "week": "Week label: the Sunday nearest to the collection date (one row per hospital per week)",
     "state": "Two-letter state or territory code",
     "period": "train / gap / test, from TEST_START in src/common/definitions.py",
     "admissions": "New confirmed adult COVID admissions in the week (weekly total); missing if hidden",
@@ -40,6 +40,16 @@ DESCRIPTIONS = {
     "admissions_hidden": "1 if admissions were hidden (-999999, a value of 1 to 3)",
     "pressure_now": "1 if this week's bed occupancy is at or above the pressure threshold",
     "zone_now": "Normal / Watch / Pressure / Severe, from this week's bed occupancy",
+    "year": "Year of the week (one Parquet folder per year)",
+    "week_no": "Week number counted from 5 Jan 2020 (used by the window functions)",
+    "adm_change": "Admissions this week minus last week",
+    "adm_accel": "This week's change minus last week's change (is the rise speeding up?)",
+    "state_adm_change": "State admissions this week minus last week",
+    "national_adm_change": "National admissions this week minus last week",
+    "week_of_year": "Week of the year (1-53), for season",
+    "month": "Month (1-12), for season",
+    "hospital_subtype": "Hospital type (for example Short Term, Critical Access)",
+    "is_metro_micro": "True = metropolitan or micropolitan (urban) area; False = rural",
 }
 
 
