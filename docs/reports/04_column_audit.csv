@@ -1,95 +1,129 @@
 column,dtype,family,missing_pct,hidden_pct,zero_pct,negative_pct,positive_pct,first_filled,last_filled,decision,reason
 hospital_pk,string,Identity / other,0.0,,,,,,,Keep,key column
-state,string,Identity / other,0.0,,,,,,,Keep,key column
-ccn,string,Identity / other,0.140549503219037,,,,,,,Drop,name or address text; hospital_pk already identifies the hospital
-hospital_name,string,Identity / other,0.0,,,,,,,Drop,name or address text; hospital_pk already identifies the hospital
-address,string,Identity / other,0.04598624298871718,,,,,,,Drop,name or address text; hospital_pk already identifies the hospital
-city,string,Identity / other,0.043689874900932325,,,,,,,Drop,name or address text; hospital_pk already identifies the hospital
-zip,string,Identity / other,0.0005888123302012442,,,,,,,Drop,name or address text; hospital_pk already identifies the hospital
-hospital_subtype,string,Identity / other,0.0,,,,,,,Keep,hospital profile or correction flag
-fips_code,string,Identity / other,0.08838073076320677,,,,,,,Maybe,other code (for example county)
-publication_date,date,Identity / other,0.0,,,,,,,Keep,hospital profile or correction flag
 collection_week,date,Identity / other,0.0,,,,,,,Keep,key column
+state,string,Identity / other,0.0,,,,,,,Keep,key column
+ccn,string,Identity / other,0.1341105752214929,,,,,,,Drop,name or address text; hospital_pk already identifies the hospital
+hospital_name,string,Identity / other,0.0,,,,,,,Drop,name or address text; hospital_pk already identifies the hospital
+address,string,Identity / other,0.042280224142581924,,,,,,,Drop,name or address text; hospital_pk already identifies the hospital
+city,string,Identity / other,0.042280224142581924,,,,,,,Drop,name or address text; hospital_pk already identifies the hospital
+zip,string,Identity / other,0.0018174756984367796,,,,,,,Drop,name or address text; hospital_pk already identifies the hospital
+hospital_subtype,string,Identity / other,0.0,,,,,,,Keep,hospital profile or correction flag
+fips_code,string,Identity / other,0.09431742308729814,,,,,,,Maybe,other code (for example county)
 is_metro_micro,boolean,Identity / other,0.0,,,,,,,Keep,hospital profile or correction flag
-total_beds_7_day_sum,double,7-day totals,27.1522562699681,0.008714422486978415,1.182099634112018,0.0,71.65692967343291,2020-07-31,2024-02-18,Maybe,extra measure
-all_adult_hospital_beds_7_day_sum,double,7-day totals,27.859478759772813,0.012070652769125507,1.9976047114407414,0.0,70.13084587601732,2020-07-31,2024-02-18,Maybe,extra measure
-all_adult_hospital_inpatient_beds_7_day_sum,double,7-day totals,0.6935031625110255,0.022257106081607032,2.257683117690631,0.0,97.02655661371674,2020-07-31,2024-02-18,Maybe,extra measure
-inpatient_beds_used_7_day_sum,double,7-day totals,0.5479487544852779,0.46604495935428486,1.4098522434338594,0.0,97.57615404272659,2020-07-31,2024-02-18,Keep,used by the forecasting module
-all_adult_hospital_inpatient_bed_occupied_7_day_sum,double,7-day totals,0.41163870004368985,0.5160940074213906,3.068242171445664,0.0,96.00402512108926,2020-07-31,2024-02-18,Keep,used by the forecasting module
-total_adult_patients_hosp_confirmed_suspected_covid_7d_sum,double,7-day totals,6.357112323017734,7.532205090400357,25.53349341177884,0.0,60.57718917480308,2020-07-31,2024-02-18,Maybe,suspected cases
-total_adult_patients_hospitalized_confirmed_covid_7_day_sum,double,7-day totals,0.33450428478732686,8.052597427832216,30.450488537590367,0.0,61.16240974979009,2020-07-31,2024-02-18,Keep,used by the forecasting module
-total_pediatric_patients_hosp_confirmed_suspected_covid_7d_sum,double,7-day totals,6.356523510687532,5.617505155051951,81.35543420787666,5.888123302012443e-05,6.670478245150829,2020-07-31,2024-02-18,Maybe,suspected cases
-total_pediatric_patients_hospitalized_confirmed_covid_7_day_sum,double,7-day totals,0.38113822133926545,4.038310485452214,90.7153716524547,0.0,4.865179640753809,2020-07-31,2024-02-18,Maybe,extra measure
-inpatient_beds_7_day_sum,double,7-day totals,0.5577230391666186,0.01330715866254812,0.5577819203996387,0.0,98.8711878817712,2020-07-31,2024-02-18,Maybe,extra measure
-total_icu_beds_7_day_sum,double,7-day totals,0.2514228649959313,0.24211963017875165,34.07415738011487,0.0,65.43230012471045,2020-07-31,2024-02-18,Maybe,extra measure
-total_staffed_adult_icu_beds_7_day_sum,double,7-day totals,1.2675363032242186,0.24524033552881824,35.08008436503067,0.0,63.40713899621629,2020-07-31,2024-02-18,Maybe,extra measure
-icu_beds_used_7_day_sum,double,7-day totals,1.217133967758992,1.6294792425989235,36.639848227733765,0.0,60.51353856190832,2020-07-31,2024-02-18,Keep,used by the forecasting module
-staffed_adult_icu_bed_occupancy_7_day_sum,double,7-day totals,1.2501663394832818,1.6446117194850953,37.972330530979185,0.0,59.13289141005243,2020-07-31,2024-02-18,Maybe,extra measure
-staffed_icu_adult_patients_confirmed_suspected_covid_7d_sum,double,7-day totals,6.631322225192453,7.744942985302067,49.7065359346277,0.0,35.91719885487779,2020-07-31,2024-02-18,Maybe,suspected cases
-staffed_icu_adult_patients_confirmed_covid_7_day_sum,double,7-day totals,1.2480466150945573,7.936954686180693,56.26714179896298,0.0,34.54785689976177,2020-07-31,2024-02-18,Keep,used by the forecasting module
-total_patients_hospitalized_confirmed_influenza_7_day_sum,double,7-day totals,10.276188311604196,5.928986877728409,72.94890168836048,0.0,10.845923122306914,2020-07-31,2024-02-18,Keep,used by the forecasting module
-icu_patients_confirmed_influenza_7_day_sum,double,7-day totals,10.304510184686876,2.6975259283509603,84.05767063486923,0.0,2.9402932520929426,2020-07-31,2024-02-18,Maybe,influenza fields
-total_patients_hosp_confirmed_influenza_and_covid_7d_sum,double,7-day totals,42.86006168397971,1.1214519641012899,54.769144349697996,0.0,1.249342002221006,2020-07-31,2024-02-18,Maybe,influenza fields
-total_beds_7_day_coverage,double,Coverage (days reported),0.0,0.0,27.1522562699681,0.0,72.84774373003191,2020-07-31,2024-02-18,Keep,reliability signal
-all_adult_hospital_beds_7_day_coverage,double,Coverage (days reported),0.0,0.0,27.859478759772813,0.0,72.14052124022719,2020-07-31,2024-02-18,Keep,reliability signal
-all_adult_hospital_inpatient_beds_7_day_coverage,double,Coverage (days reported),0.0,0.0,0.6935031625110255,0.0,99.30649683748898,2020-07-31,2024-02-18,Keep,reliability signal
-inpatient_beds_used_7_day_coverage,double,Coverage (days reported),0.0,0.0,0.5479487544852779,0.0,99.45205124551472,2020-07-31,2024-02-18,Keep,used by the forecasting module
-all_adult_hospital_inpatient_bed_occupied_7_day_coverage,double,Coverage (days reported),0.0,0.0,0.41163870004368985,0.0,99.5883612999563,2020-07-31,2024-02-18,Keep,reliability signal
-total_adult_patients_hosp_confirmed_suspected_covid_7d_cov,double,Identity / other,0.0,0.0,6.357112323017734,0.0,93.64288767698227,2020-07-31,2024-02-18,Maybe,suspected cases
-total_adult_patients_hospitalized_confirmed_covid_7_day_coverage,double,Coverage (days reported),0.0,0.0,0.33450428478732686,0.0,99.66549571521267,2020-07-31,2024-02-18,Keep,used by the forecasting module
-total_pediatric_patients_hosp_confirmed_suspected_covid_7d_cov,double,Identity / other,0.0,0.0,6.356523510687532,0.0,93.64347648931246,2020-07-31,2024-02-18,Maybe,suspected cases
-total_pediatric_patients_hosp_confirmed_covid_7d_cov,double,Identity / other,0.0,0.0,0.38113822133926545,0.0,99.61886177866073,2020-07-31,2024-02-18,Maybe,extra measure
-inpatient_beds_7_day_coverage,double,Coverage (days reported),0.0,0.0,0.5577230391666186,0.0,99.44227696083338,2020-07-31,2024-02-18,Keep,reliability signal
-total_icu_beds_7_day_coverage,double,Coverage (days reported),0.0,0.0,0.2514228649959313,0.0,99.74857713500407,2020-07-31,2024-02-18,Keep,reliability signal
-total_staffed_adult_icu_beds_7_day_coverage,double,Coverage (days reported),0.0,0.0,1.2675363032242186,0.0,98.73246369677578,2020-07-31,2024-02-18,Keep,reliability signal
-icu_beds_used_7_day_coverage,double,Coverage (days reported),0.0,0.0,1.217133967758992,0.0,98.782866032241,2020-07-31,2024-02-18,Keep,used by the forecasting module
-staffed_adult_icu_bed_occupancy_7_day_coverage,double,Coverage (days reported),0.0,0.0,1.2501663394832818,0.0,98.74983366051671,2020-07-31,2024-02-18,Keep,reliability signal
-staffed_icu_adult_patients_confirmed_suspected_covid_7d_cov,double,Identity / other,0.0,0.0,6.631322225192453,0.0,93.36867777480755,2020-07-31,2024-02-18,Maybe,suspected cases
-staffed_icu_adult_patients_confirmed_covid_7_day_coverage,double,Coverage (days reported),0.0,0.0,1.2480466150945573,0.0,98.75195338490545,2020-07-31,2024-02-18,Keep,reliability signal
-total_patients_hospitalized_confirmed_influenza_7_day_coverage,double,Coverage (days reported),0.0,0.0,10.276188311604196,0.0,89.7238116883958,2020-07-31,2024-02-18,Keep,used by the forecasting module
-icu_patients_confirmed_influenza_7_day_coverage,double,Coverage (days reported),0.0,0.0,10.304510184686876,0.0,89.69548981531312,2020-07-31,2024-02-18,Keep,reliability signal
-total_patients_hosp_confirmed_influenza_and_covid_7d_cov,double,Identity / other,0.0,0.0,42.86006168397971,0.0,57.13993831602029,2020-07-31,2024-02-18,Maybe,influenza fields
-previous_day_admission_adult_covid_confirmed_7_day_sum,double,7-day totals,0.15921485408641645,22.437635942046736,38.77023011963489,0.0,38.63291908423196,2020-07-31,2024-02-18,Keep,core column: targets or inputs
-previous_day_admission_adult_covid_confirmed_18_19_7_day_sum,double,7-day totals,1.4170946350953346,3.2475355259919425,95.24704798938254,0.0,0.08832184953018896,2020-07-31,2024-02-18,Maybe,"age band, many zeros"
-previous_day_admission_adult_covid_confirmed_20_29_7_day_sum,double,7-day totals,3.280685660182273,14.42878727034847,79.66725037595667,0.0,2.6232766935125937,2020-07-31,2024-02-18,Maybe,"age band, many zeros"
-previous_day_admission_adult_covid_confirmed_30_39_7_day_sum,double,7-day totals,3.3184285305481724,16.924409450673426,75.4625415259896,5.888123302012443e-05,4.294561611555789,2020-07-31,2024-02-18,Maybe,"age band, many zeros"
-previous_day_admission_adult_covid_confirmed_40_49_7_day_sum,double,7-day totals,3.309125295730993,18.439717982446325,73.04004983707563,5.888123302012443e-05,5.211048003514033,2020-07-31,2024-02-18,Maybe,"age band, many zeros"
-previous_day_admission_adult_covid_confirmed_50_59_7_day_sum,double,7-day totals,3.1688701986770567,21.856242647206027,66.08741272329236,5.888123302012443e-05,8.887415549591534,2020-07-31,2024-02-18,Maybe,"age band, many zeros"
-previous_day_admission_adult_covid_confirmed_60_69_7_day_sum,double,7-day totals,3.0039438649876877,24.727468212966354,59.798425986878904,0.0,12.470161935167049,2020-07-31,2024-02-18,Maybe,"age band, many zeros"
-previous_day_admission_adult_covid_confirmed_70_79_7_day_sum,double,7-day totals,2.9199203454679705,25.864700347517037,57.60086060810182,0.0,13.614518698913166,2020-07-31,2024-02-18,Keep,used by the forecasting module
-previous_day_admission_adult_covid_confirmed_80plus_7_day_sum,double,7-day totals,3.216505116190337,25.70148156958525,57.65797540413134,5.888123302012443e-05,13.42397902886005,2020-07-31,2024-02-18,Keep,used by the forecasting module
-previous_day_admission_adult_covid_confirmed_unknown_7_day_sum,double,7-day totals,0.9816679169115144,2.010381939006108,95.77921657341842,0.0,1.2287335706639482,2020-07-31,2024-02-18,Maybe,"age band, many zeros"
-previous_day_admission_pediatric_covid_confirmed_7_day_sum,double,7-day totals,0.833287209700801,5.3577211549671615,92.00298645613879,0.0,1.8060051791932494,2020-07-31,2024-02-18,Keep,used by the forecasting module
-previous_day_covid_ed_visits_7_day_sum,double,7-day totals,6.466042604104964,7.1892807892911526,21.02124788174764,0.0,65.32342872485624,2020-07-31,2024-02-18,Keep,used by the forecasting module
-previous_day_admission_adult_covid_suspected_7_day_sum,double,7-day totals,5.367966489512663,13.029415886392194,62.32242892151956,0.0,19.280188702575572,2020-07-31,2024-02-18,Keep,used by the forecasting module
-previous_day_admission_adult_covid_suspected_18_19_7_day_sum,double,7-day totals,7.697837998885967,2.8460832792607342,89.22102483963697,0.0,0.23505388221632018,2020-07-31,2024-02-18,Maybe,"age band, many zeros"
-previous_day_admission_adult_covid_suspected_20_29_7_day_sum,double,7-day totals,9.339329013020995,8.013794695271955,79.97390383752548,0.0,2.6729724541815614,2020-07-31,2024-02-18,Maybe,"age band, many zeros"
-previous_day_admission_adult_covid_suspected_30_39_7_day_sum,double,7-day totals,9.372714672143406,9.096502808046003,77.84876237536315,0.0,3.682020144447449,2020-07-31,2024-02-18,Maybe,"age band, many zeros"
-previous_day_admission_adult_covid_suspected_40_49_7_day_sum,double,7-day totals,9.419819658559506,9.635383852646182,76.90595607224492,0.0,4.038840416549391,2020-07-31,2024-02-18,Maybe,"age band, many zeros"
-previous_day_admission_adult_covid_suspected_50_59_7_day_sum,double,7-day totals,9.29452039469268,10.739230328074454,73.73060893793564,5.888123302012443e-05,6.2355814580642,2020-07-31,2024-02-18,Maybe,"age band, many zeros"
-previous_day_admission_adult_covid_suspected_60_69_7_day_sum,double,7-day totals,9.215855067377795,11.400878743521591,71.25406427710921,0.0,8.129201911991416,2020-07-31,2024-02-18,Maybe,"age band, many zeros"
-previous_day_admission_adult_covid_suspected_70_79_7_day_sum,double,7-day totals,9.23740559866316,11.51846456586278,71.06540880651274,0.0,8.17872102896132,2020-07-31,2024-02-18,Maybe,"age band, many zeros"
-previous_day_admission_adult_covid_suspected_80plus_7_day_sum,double,7-day totals,9.586689072938539,11.2818208903549,71.55730262716285,0.0,7.574187409543711,2020-07-31,2024-02-18,Maybe,"age band, many zeros"
-previous_day_admission_adult_covid_suspected_unknown_7_day_sum,double,7-day totals,7.238858787494097,1.217605017623153,90.74916948020825,5.888123302012443e-05,0.7943078334414756,2020-07-31,2024-02-18,Maybe,"age band, many zeros"
-previous_day_admission_pediatric_covid_suspected_7_day_sum,double,7-day totals,7.159369122916929,4.454836327836574,85.90530484580772,0.0,2.480489703438778,2020-07-31,2024-02-18,Maybe,suspected cases
-previous_day_total_ed_visits_7_day_sum,double,7-day totals,6.194600119882191,0.24471040443163714,11.448984710899033,0.0,82.11170476478713,2020-07-31,2024-02-18,Keep,used by the forecasting module
-previous_day_admission_influenza_confirmed_7_day_sum,double,7-day totals,10.303568084958554,8.135561085157573,78.16189277256417,0.0,3.3989780573196953,2020-07-31,2024-02-18,Keep,used by the forecasting module
-total_beds_7_day_avg,double,7-day averages,27.1522562699681,0.08732086856884452,1.182099634112018,0.0,71.57832322735105,2020-07-31,2024-02-18,Maybe,extra measure
-all_adult_hospital_beds_7_day_avg,double,7-day averages,27.859478759772813,0.16304213423272454,1.9976047114407414,0.0,69.97987439455372,2020-07-31,2024-02-18,Maybe,extra measure
-all_adult_hospital_inpatient_beds_7_day_avg,double,7-day averages,0.6935031625110255,0.5237485677140068,2.257683117690631,0.0,96.52506515208434,2020-07-31,2024-02-18,Maybe,extra measure
-inpatient_beds_used_7_day_avg,double,7-day averages,0.5479487544852779,8.116719090591133,1.4098522434338594,0.0,89.92547991148973,2020-07-31,2024-02-18,Keep,core column: targets or inputs
-all_adult_hospital_inpatient_bed_occupied_7_day_avg,double,7-day averages,0.41163870004368985,8.367494262023842,3.068242171445664,0.0,88.1526248664868,2020-07-31,2024-02-18,Maybe,extra measure
-total_adult_patients_hosp_confirmed_suspected_covid_7d_avg,double,7-day averages,6.357112323017734,31.49674916712496,25.53349341177884,0.0,36.612645098078474,2020-07-31,2024-02-18,Maybe,suspected cases
-total_adult_patients_hospitalized_confirmed_covid_7_day_avg,double,7-day averages,0.33450428478732686,33.96393171190119,30.450488537590367,0.0,35.25107546572112,2020-07-31,2024-02-18,Keep,core column: targets or inputs
-total_pediatric_patients_hosp_confirmed_suspected_covid_7d_avg,double,7-day averages,6.356523510687532,10.70407823196144,81.35543420787666,5.888123302012443e-05,1.5839051682413545,2020-07-31,2024-02-18,Maybe,suspected cases
-total_pediatric_patients_hospitalized_confirmed_covid_7_day_avg,double,7-day averages,0.38113822133926545,7.937720142209954,90.7153716524547,0.0,0.9657699839960685,2020-07-31,2024-02-18,Maybe,extra measure
-inpatient_beds_7_day_avg,double,7-day averages,0.5577230391666186,0.3840234017572515,0.5577819203996387,0.0,98.5004716386765,2020-07-31,2024-02-18,Keep,core column: targets or inputs
-total_icu_beds_7_day_avg,double,7-day averages,0.2514228649959313,5.052186436825736,34.07415738011487,0.0,60.622233318063465,2020-07-31,2024-02-18,Keep,core column: targets or inputs
-total_staffed_adult_icu_beds_7_day_avg,double,7-day averages,1.2675363032242186,5.073324799479961,35.08008436503067,0.0,58.57905453226515,2020-07-31,2024-02-18,Maybe,extra measure
-icu_beds_used_7_day_avg,double,7-day averages,1.217133967758992,12.375539793703712,36.639848227733765,0.0,49.76747801080353,2020-07-31,2024-02-18,Keep,core column: targets or inputs
-staffed_adult_icu_bed_occupancy_7_day_avg,double,7-day averages,1.2501663394832818,12.53528457888731,37.972330530979185,0.0,48.242218550650215,2020-07-31,2024-02-18,Maybe,extra measure
-staffed_icu_adult_patients_confirmed_suspected_covid_7d_avg,double,7-day averages,6.631322225192453,30.151371873848134,49.7065359346277,0.0,13.510769966331715,2020-07-31,2024-02-18,Maybe,suspected cases
-staffed_icu_adult_patients_confirmed_covid_7_day_avg,double,7-day averages,1.2480466150945573,30.28138163635657,56.26714179896298,0.0,12.203429949585896,2020-07-31,2024-02-18,Maybe,extra measure
-total_patients_hospitalized_confirmed_influenza_7_day_avg,double,7-day averages,10.276188311604196,14.696108068259836,72.94890168836048,0.0,2.0788019317754873,2020-07-31,2024-02-18,Keep,used by the forecasting module
-icu_patients_confirmed_influenza_7_day_avg,double,7-day averages,10.304510184686876,5.47483592744419,84.05767063486923,0.0,0.16298325299970884,2020-07-31,2024-02-18,Maybe,influenza fields
-total_patients_hosp_confirmed_influenza_and_covid_7d_avg,double,7-day averages,42.86006168397971,2.220293534722852,54.769144349697996,0.0,0.15050043159944693,2020-07-31,2024-02-18,Maybe,influenza fields
+total_beds_7_day_avg,double,7-day averages,31.653348077206367,0.07365559409454317,1.331061807565673,0.0,66.9419345211334,2019-12-29,2024-04-21,Maybe,extra measure
+all_adult_hospital_beds_7_day_avg,double,7-day averages,37.646713334340916,0.13659764722988008,1.7727084022858104,0.0,60.4439806161434,2019-12-29,2024-04-21,Maybe,extra measure
+all_adult_hospital_inpatient_beds_7_day_avg,double,7-day averages,7.340688689370445,0.48450075855696256,2.018067621574776,0.0,90.15674293049783,2019-12-29,2024-04-21,Maybe,extra measure
+inpatient_beds_used_7_day_avg,double,7-day averages,1.9716741629567842,8.215564096628487,1.4635462203201435,0.0,88.34921552009459,2019-12-29,2024-04-21,Keep,core column: targets or inputs
+all_adult_hospital_inpatient_bed_occupied_7_day_avg,double,7-day averages,7.049127324694903,7.877609273334953,2.806373791617802,0.0,82.26688961035234,2019-12-29,2024-04-21,Maybe,extra measure
+inpatient_beds_used_covid_7_day_avg,double,7-day averages,12.869162794168007,29.935068289257952,22.991258898456675,0.0,34.20451001811736,2019-12-29,2024-04-21,Maybe,extra measure
+total_adult_patients_hospitalized_confirmed_and_suspected_covid_7_day_avg,double,7-day averages,18.757688400487467,27.804795457458635,22.27842579820663,0.0,31.159090343847264,2019-12-29,2024-04-21,Maybe,suspected cases
+total_adult_patients_hospitalized_confirmed_covid_7_day_avg,double,7-day averages,6.425446190283966,32.6463594048628,30.061048052144333,0.0,30.867146352708904,2019-12-29,2024-04-21,Keep,core column: targets or inputs
+total_pediatric_patients_hospitalized_confirmed_and_suspected_covid_7_day_avg,double,7-day averages,19.189004080711225,9.342781656122119,70.08922849113168,9.565661570719892e-05,1.378890115419273,2019-12-29,2024-04-21,Maybe,suspected cases
+total_pediatric_patients_hospitalized_confirmed_covid_7_day_avg,double,7-day averages,6.966862635186712,7.3853603289057075,84.78782406069986,0.0,0.8599529752077189,2019-12-29,2024-04-21,Maybe,extra measure
+inpatient_beds_7_day_avg,double,7-day averages,1.9716741629567842,0.3740173674151478,0.6034019318810109,0.0,97.05090653774705,2019-12-29,2024-04-21,Keep,core column: targets or inputs
+total_icu_beds_7_day_avg,double,7-day averages,0.7639137330376906,5.0766879088124615,33.75607180368201,0.0,60.40332655446783,2019-12-29,2024-04-21,Keep,core column: targets or inputs
+total_staffed_adult_icu_beds_7_day_avg,double,7-day averages,7.894157867852298,4.7810133096615095,32.86780447022497,0.0,54.45702435226123,2019-12-29,2024-04-21,Maybe,extra measure
+icu_beds_used_7_day_avg,double,7-day averages,7.894157867852298,11.671828935360999,34.32522866713985,0.0,46.10878452964686,2019-12-29,2024-04-21,Keep,core column: targets or inputs
+staffed_adult_icu_bed_occupancy_7_day_avg,double,7-day averages,7.894157867852298,11.835114778373187,35.57555629104864,0.0,44.695171062725876,2019-12-29,2024-04-21,Maybe,extra measure
+staffed_icu_adult_patients_confirmed_and_suspected_covid_7_day_avg,double,7-day averages,19.467747458882005,26.33818822543586,43.17643097514267,0.0,11.017633340539469,2019-12-29,2024-04-21,Maybe,suspected cases
+staffed_icu_adult_patients_confirmed_covid_7_day_avg,double,7-day averages,7.894157867852298,27.903800054715585,54.35821106823569,0.0,9.843831009196421,2019-12-29,2024-04-21,Maybe,extra measure
+total_patients_hospitalized_confirmed_influenza_7_day_avg,double,7-day averages,15.58571502363675,15.426733728331385,66.57298695435075,0.0,2.41456429368111,2019-12-29,2024-04-21,Keep,used by the forecasting module
+icu_patients_confirmed_influenza_7_day_avg,double,7-day averages,15.60857695479077,6.064246809373583,78.14925493062026,0.0,0.17792130521537786,2019-12-29,2024-04-21,Maybe,influenza fields
+total_patients_hospitalized_confirmed_influenza_and_covid_7_day_avg,double,7-day averages,51.170932632871825,2.0150066098721453,46.68329816358429,0.0,0.13076259367174004,2019-12-29,2024-04-21,Maybe,influenza fields
+total_beds_7_day_sum,double,7-day totals,31.653348077206367,0.009374348339305495,1.331061807565673,0.0,67.00621576688864,2019-12-29,2024-04-21,Maybe,extra measure
+all_adult_hospital_beds_7_day_sum,double,7-day totals,37.646713334340916,0.010904854190620678,1.7727084022858104,0.0,60.569673409182656,2019-12-29,2024-04-21,Maybe,extra measure
+all_adult_hospital_inpatient_beds_7_day_sum,double,7-day totals,7.340688689370445,0.022383648075484548,2.018067621574776,0.0,90.6188600409793,2019-12-29,2024-04-21,Maybe,extra measure
+inpatient_beds_used_7_day_sum,double,7-day totals,1.9716741629567842,0.5048756177025959,1.4635462203201435,0.0,96.05990399902048,2019-12-29,2024-04-21,Keep,used by the forecasting module
+all_adult_hospital_inpatient_bed_occupied_7_day_sum,double,7-day totals,7.049127324694903,0.47598731975902187,2.806373791617802,0.0,89.66851156392826,2019-12-29,2024-04-21,Keep,used by the forecasting module
+inpatient_beds_used_covid_7_day_sum,double,7-day totals,12.869162794168007,7.320600800071934,22.991258898456675,0.0,56.81897750730339,2019-12-29,2024-04-21,Maybe,extra measure
+total_adult_patients_hospitalized_confirmed_and_suspected_covid_7_day_sum,double,7-day totals,18.757688400487467,6.719303313736481,22.27842579820663,0.0,52.24458248756943,2019-12-29,2024-04-21,Maybe,suspected cases
+total_adult_patients_hospitalized_confirmed_covid_7_day_sum,double,7-day totals,6.425446190283966,7.928020309812647,30.061048052144333,0.0,55.585485447759055,2019-12-29,2024-04-21,Keep,used by the forecasting module
+total_pediatric_patients_hospitalized_confirmed_and_suspected_covid_7_day_sum,double,7-day totals,19.189004080711225,4.903358121151017,70.08922849113168,9.565661570719892e-05,5.818313650390371,2019-12-29,2024-04-21,Maybe,suspected cases
+total_pediatric_patients_hospitalized_confirmed_covid_7_day_sum,double,7-day totals,6.966862635186712,3.7801581395170873,84.78782406069986,0.0,4.465155164596339,2019-12-29,2024-04-21,Maybe,extra measure
+inpatient_beds_7_day_sum,double,7-day totals,1.9716741629567842,0.020757485608462165,0.6034019318810109,0.0,97.40416641955375,2019-12-29,2024-04-21,Maybe,extra measure
+total_icu_beds_7_day_sum,double,7-day totals,0.7639137330376906,0.2526291220827124,33.75607180368201,0.0,65.22738534119759,2019-12-29,2024-04-21,Maybe,extra measure
+total_staffed_adult_icu_beds_7_day_sum,double,7-day totals,7.894157867852298,0.22517567337474628,32.86780447022497,0.0,59.01286198854798,2019-12-29,2024-04-21,Maybe,extra measure
+icu_beds_used_7_day_sum,double,7-day totals,7.894157867852298,1.5136702869507157,34.32522866713985,0.0,56.26694317805714,2019-12-29,2024-04-21,Keep,used by the forecasting module
+staffed_adult_icu_bed_occupancy_7_day_sum,double,7-day totals,7.894157867852298,1.5300275682366469,35.57555629104864,0.0,55.00025827286241,2019-12-29,2024-04-21,Maybe,extra measure
+staffed_icu_adult_patients_confirmed_and_suspected_covid_7_day_sum,double,7-day totals,19.467747458882005,7.032483073561851,43.17643097514267,0.0,30.323338492413477,2019-12-29,2024-04-21,Maybe,suspected cases
+staffed_icu_adult_patients_confirmed_covid_7_day_sum,double,7-day totals,7.894157867852298,7.838581374126416,54.35821106823569,0.0,29.90904968978559,2019-12-29,2024-04-21,Keep,used by the forecasting module
+total_patients_hospitalized_confirmed_influenza_7_day_sum,double,7-day totals,15.58571502363675,6.0226361815409515,66.57298695435075,0.0,11.818661840471549,2019-12-29,2024-04-21,Keep,used by the forecasting module
+icu_patients_confirmed_influenza_7_day_sum,double,7-day totals,15.60857695479077,2.9445019446989975,78.14925493062026,0.0,3.2976661698899647,2019-12-29,2024-04-21,Maybe,influenza fields
+total_patients_hospitalized_confirmed_influenza_and_covid_7_day_sum,double,7-day totals,51.170932632871825,1.0335697327162845,46.68329816358429,0.0,1.1121994708275977,2019-12-29,2024-04-21,Maybe,influenza fields
+total_beds_7_day_coverage,double,Coverage (days reported),0.0,0.0,31.653348077206367,0.0,68.34665192279363,2019-12-29,2024-04-21,Keep,reliability signal
+all_adult_hospital_beds_7_day_coverage,double,Coverage (days reported),0.0,0.0,37.646713334340916,0.0,62.353286665659084,2019-12-29,2024-04-21,Keep,reliability signal
+all_adult_hospital_inpatient_beds_7_day_coverage,double,Coverage (days reported),0.0,0.0,7.340688689370445,0.0,92.65931131062956,2019-12-29,2024-04-21,Keep,reliability signal
+inpatient_beds_used_7_day_coverage,double,Coverage (days reported),0.0,0.0,1.9716741629567842,0.0,98.02832583704321,2019-12-29,2024-04-21,Keep,used by the forecasting module
+all_adult_hospital_inpatient_bed_occupied_7_day_coverage,double,Coverage (days reported),0.0,0.0,7.049127324694903,0.0,92.95087267530509,2019-12-29,2024-04-21,Keep,reliability signal
+inpatient_beds_used_covid_7_day_coverage,double,Coverage (days reported),0.0,0.0,12.869162794168007,0.0,87.130837205832,2019-12-29,2024-04-21,Keep,reliability signal
+total_adult_patients_hospitalized_confirmed_and_suspected_covid_7_day_coverage,double,Coverage (days reported),0.0,0.0,18.757688400487467,0.0,81.24231159951253,2019-12-29,2024-04-21,Keep,reliability signal
+total_adult_patients_hospitalized_confirmed_covid_7_day_coverage,double,Coverage (days reported),0.0,0.0,6.425446190283966,0.0,93.57455380971604,2019-12-29,2024-04-21,Keep,used by the forecasting module
+total_pediatric_patients_hospitalized_confirmed_and_suspected_covid_7_day_coverage,double,Coverage (days reported),0.0,0.0,19.189004080711225,0.0,80.81099591928877,2019-12-29,2024-04-21,Keep,reliability signal
+total_pediatric_patients_hospitalized_confirmed_covid_7_day_coverage,double,Coverage (days reported),0.0,0.0,6.966862635186712,0.0,93.03313736481329,2019-12-29,2024-04-21,Keep,reliability signal
+inpatient_beds_7_day_coverage,double,Coverage (days reported),0.0,0.0,1.9716741629567842,0.0,98.02832583704321,2019-12-29,2024-04-21,Keep,reliability signal
+total_icu_beds_7_day_coverage,double,Coverage (days reported),0.0,0.0,0.7639137330376906,0.0,99.2360862669623,2019-12-29,2024-04-21,Keep,reliability signal
+total_staffed_adult_icu_beds_7_day_coverage,double,Coverage (days reported),0.0,0.0,7.894157867852298,0.0,92.1058421321477,2019-12-29,2024-04-21,Keep,reliability signal
+icu_beds_used_7_day_coverage,double,Coverage (days reported),0.0,0.0,7.894157867852298,0.0,92.1058421321477,2019-12-29,2024-04-21,Keep,used by the forecasting module
+staffed_adult_icu_bed_occupancy_7_day_coverage,double,Coverage (days reported),0.0,0.0,7.894157867852298,0.0,92.1058421321477,2019-12-29,2024-04-21,Keep,reliability signal
+staffed_icu_adult_patients_confirmed_and_suspected_covid_7_day_coverage,double,Coverage (days reported),0.0,0.0,19.467747458882005,0.0,80.532252541118,2019-12-29,2024-04-21,Keep,reliability signal
+staffed_icu_adult_patients_confirmed_covid_7_day_coverage,double,Coverage (days reported),0.0,0.0,7.894157867852298,0.0,92.1058421321477,2019-12-29,2024-04-21,Keep,reliability signal
+total_patients_hospitalized_confirmed_influenza_7_day_coverage,double,Coverage (days reported),0.0,0.0,15.58571502363675,0.0,84.41428497636325,2019-12-29,2024-04-21,Keep,used by the forecasting module
+icu_patients_confirmed_influenza_7_day_coverage,double,Coverage (days reported),0.0,0.0,15.60857695479077,0.0,84.39142304520922,2019-12-29,2024-04-21,Keep,reliability signal
+total_patients_hospitalized_confirmed_influenza_and_covid_7_day_coverage,double,Coverage (days reported),0.0,0.0,51.170932632871825,0.0,48.829067367128175,2019-12-29,2024-04-21,Keep,reliability signal
+previous_day_admission_adult_covid_confirmed_7_day_sum,double,7-day totals,6.562522120592383,21.54827885051358,37.77049299506603,0.0,34.11870603382801,2019-12-29,2024-04-21,Keep,core column: targets or inputs
+previous_day_admission_adult_covid_confirmed_18_19_7_day_sum,double,7-day totals,8.238617341013923,2.7301354688991646,88.96141786062066,0.0,0.06982932946625908,2019-12-29,2024-04-21,Maybe,"age band, many zeros"
+previous_day_admission_adult_covid_confirmed_20_29_7_day_sum,double,7-day totals,10.072641633968047,12.324302711099802,75.49430556166695,0.0,2.1087500932652006,2019-12-29,2024-04-21,Maybe,"age band, many zeros"
+previous_day_admission_adult_covid_confirmed_30_39_7_day_sum,double,7-day totals,10.156436829327554,14.571085300830491,71.82080454866339,0.0,3.4516733211785606,2019-12-29,2024-04-21,Maybe,"age band, many zeros"
+previous_day_admission_adult_covid_confirmed_40_49_7_day_sum,double,7-day totals,10.141418740661523,15.917739136756436,69.77126590052094,0.0,4.169576222061096,2019-12-29,2024-04-21,Maybe,"age band, many zeros"
+previous_day_admission_adult_covid_confirmed_50_59_7_day_sum,double,7-day totals,10.010560490374075,19.343393858462644,63.491983019037576,0.0,7.154062632125701,2019-12-29,2024-04-21,Maybe,"age band, many zeros"
+previous_day_admission_adult_covid_confirmed_60_69_7_day_sum,double,7-day totals,9.849953032601688,22.458929832046113,57.380003558426104,0.0,10.311113576926097,2019-12-29,2024-04-21,Maybe,"age band, many zeros"
+previous_day_admission_adult_covid_confirmed_70_79_7_day_sum,double,7-day totals,9.767783999709204,23.865847335867596,54.773360780404936,0.0,11.593007884018256,2019-12-29,2024-04-21,Keep,used by the forecasting module
+previous_day_admission_adult_covid_confirmed_80plus_7_day_sum,double,7-day totals,9.995925028170873,23.8486291450403,54.39111694403897,0.0,11.764328882749851,2019-12-29,2024-04-21,Keep,used by the forecasting module
+previous_day_admission_adult_covid_confirmed_unknown_7_day_sum,double,7-day totals,7.738428897480978,1.851816423475664,89.29382460020318,0.0,1.1159300788401794,2019-12-29,2024-04-21,Maybe,"age band, many zeros"
+previous_day_admission_pediatric_covid_confirmed_7_day_sum,double,7-day totals,7.399995791108909,4.878583057682852,86.1263470842907,0.0019131323141439785,1.5931609346034035,2019-12-29,2024-04-21,Keep,used by the forecasting module
+previous_day_covid_ed_visits_7_day_sum,double,7-day totals,19.058528456886606,6.364034642999944,18.50142432700788,0.0,56.07601257310557,2019-12-29,2024-04-21,Keep,used by the forecasting module
+previous_day_admission_adult_covid_suspected_7_day_sum,double,7-day totals,17.222017091924094,11.293602676854734,54.93635965357,0.0,16.548020577651165,2019-12-29,2024-04-21,Keep,used by the forecasting module
+previous_day_admission_adult_covid_suspected_18_19_7_day_sum,double,7-day totals,20.989739871399244,2.4004071145564496,76.41567008415869,0.0,0.19418292988561348,2019-12-29,2024-04-21,Maybe,"age band, many zeros"
+previous_day_admission_adult_covid_suspected_20_29_7_day_sum,double,7-day totals,22.324340973746086,6.780906174251918,68.66930168757402,0.0,2.22545116442798,2019-12-29,2024-04-21,Maybe,"age band, many zeros"
+previous_day_admission_adult_covid_suspected_30_39_7_day_sum,double,7-day totals,22.353707554768196,7.711262418620135,66.85976548824094,0.0,3.0752645383707318,2019-12-29,2024-04-21,Maybe,"age band, many zeros"
+previous_day_admission_adult_covid_suspected_40_49_7_day_sum,double,7-day totals,22.409092735262664,8.176918823882778,66.02382232357571,0.0,3.390166117278852,2019-12-29,2024-04-21,Maybe,"age band, many zeros"
+previous_day_admission_adult_covid_suspected_50_59_7_day_sum,double,7-day totals,22.274886503425464,9.12420628923117,63.35194173364224,0.0,5.248965473701126,2019-12-29,2024-04-21,Maybe,"age band, many zeros"
+previous_day_admission_adult_covid_suspected_60_69_7_day_sum,double,7-day totals,22.198265554243996,9.725408118950915,61.200433133155926,0.0,6.875893193649176,2019-12-29,2024-04-21,Maybe,"age band, many zeros"
+previous_day_admission_adult_covid_suspected_70_79_7_day_sum,double,7-day totals,22.221318798629433,9.854161923692805,60.98386655519482,0.0,6.940652722482952,2019-12-29,2024-04-21,Maybe,"age band, many zeros"
+previous_day_admission_adult_covid_suspected_80plus_7_day_sum,double,7-day totals,22.495470659246266,9.660839903348556,61.383806865466624,0.0,6.45988257193855,2019-12-29,2024-04-21,Maybe,"age band, many zeros"
+previous_day_admission_adult_covid_suspected_unknown_7_day_sum,double,7-day totals,20.400686431874316,1.0539445918619177,77.81024788455395,9.565661570719892e-05,0.7350254350941071,2019-12-29,2024-04-21,Maybe,"age band, many zeros"
+previous_day_admission_pediatric_covid_suspected_7_day_sum,double,7-day totals,20.29259445612518,3.7892455180092712,73.78386961620653,0.002582728624094371,2.131707681034922,2019-12-29,2024-04-21,Maybe,suspected cases
+previous_day_total_ed_visits_7_day_sum,double,7-day totals,18.60176811688473,0.21675789119251276,9.80786412169052,0.0,71.37360987023224,2019-12-29,2024-04-21,Keep,used by the forecasting module
+previous_day_admission_influenza_confirmed_7_day_sum,double,7-day totals,15.607716045249406,8.65261917379468,71.86279780295885,0.0,3.876866977997068,2019-12-29,2024-04-21,Keep,used by the forecasting module
+geocoded_hospital_address,string,Identity / other,0.0,,,,,,,Keep,"hospital location, for the map"
+hhs_ids,string,Identity / other,1.2121606342416247,,,,,,,Drop,name or address text; hospital_pk already identifies the hospital
+previous_day_admission_adult_covid_confirmed_7_day_coverage,double,Coverage (days reported),0.0,0.0,6.562522120592383,0.0,93.43747787940762,2019-12-29,2024-04-21,Keep,reliability signal
+previous_day_admission_pediatric_covid_confirmed_7_day_coverage,double,Coverage (days reported),0.0,0.0,7.399995791108909,0.0,92.6000042088911,2019-12-29,2024-04-21,Keep,reliability signal
+previous_day_admission_adult_covid_suspected_7_day_coverage,double,Coverage (days reported),0.0,0.0,17.222017091924094,0.0,82.7779829080759,2019-12-29,2024-04-21,Keep,reliability signal
+previous_day_admission_pediatric_covid_suspected_7_day_coverage,double,Coverage (days reported),0.0,0.0,20.29259445612518,0.0,79.70740554387481,2019-12-29,2024-04-21,Keep,reliability signal
+previous_week_personnel_covid_vaccinated_doses_administered_7_day,double,Identity / other,70.79201764673246,2.2261207607379334,20.860316470347406,0.0,6.121545122182198,2021-01-03,2024-04-21,Maybe,vaccination fields
+total_personnel_covid_vaccinated_doses_none_7_day,double,Identity / other,71.05402111715448,0.4576212495432397,8.74444952487359,0.0,19.74390810842869,2021-01-03,2024-04-21,Maybe,vaccination fields
+total_personnel_covid_vaccinated_doses_one_7_day,double,Identity / other,71.02867211399207,2.1962758966372875,11.016581117766686,0.0,15.758470871603953,2021-01-03,2024-04-21,Maybe,vaccination fields
+total_personnel_covid_vaccinated_doses_all_7_day,double,Identity / other,71.00533189975953,0.11823157701409787,7.669460477556088,0.0,21.206976045670288,2021-01-03,2024-04-21,Maybe,vaccination fields
+previous_week_patients_covid_vaccinated_doses_one_7_day,double,Identity / other,70.85572495279347,1.3346011023468394,22.701419352863862,0.0,5.108254591995834,2021-01-03,2024-04-21,Maybe,vaccination fields
+previous_week_patients_covid_vaccinated_doses_all_7_day,double,Identity / other,70.87581284209197,1.1298959447334338,22.905167944320198,0.0,5.089123268854394,2021-01-03,2024-04-21,Maybe,vaccination fields
+is_corrected,boolean,Identity / other,0.0,,,,,,,Keep,hospital profile or correction flag
+all_pediatric_inpatient_bed_occupied_7_day_avg,double,7-day averages,18.829430862267866,10.912124093414425,57.851016734168354,0.0,12.407428310149356,2020-04-05,2024-04-21,Maybe,extra measure
+all_pediatric_inpatient_bed_occupied_7_day_coverage,double,Coverage (days reported),0.0,0.0,18.829430862267866,0.0,81.17056913773213,2019-12-29,2024-04-21,Keep,reliability signal
+all_pediatric_inpatient_bed_occupied_7_day_sum,double,7-day totals,18.829430862267866,3.6410734202788197,57.851016734168354,0.0,19.67847898328496,2020-04-05,2024-04-21,Maybe,extra measure
+all_pediatric_inpatient_beds_7_day_avg,double,7-day averages,19.1301752620513,6.162007870626341,56.40918456561374,0.0,18.298632301708622,2020-04-05,2024-04-21,Maybe,extra measure
+all_pediatric_inpatient_beds_7_day_coverage,double,Coverage (days reported),0.0,0.0,19.1301752620513,0.0,80.8698247379487,2019-12-29,2024-04-21,Keep,reliability signal
+all_pediatric_inpatient_beds_7_day_sum,double,7-day totals,19.1301752620513,1.7317673707631294,56.40918456561374,0.0,22.72887280157184,2020-04-05,2024-04-21,Maybe,extra measure
+previous_day_admission_pediatric_covid_confirmed_0_4_7_day_sum,double,7-day totals,44.395478885715214,2.22793823643637,52.88720363189039,0.0,0.48937924595802684,2022-01-02,2024-04-21,Maybe,extra measure
+previous_day_admission_pediatric_covid_confirmed_12_17_7_day_sum,double,7-day totals,46.787563874705135,1.2269874096762405,51.85583400133537,0.0,0.12961471428325666,2022-01-02,2024-04-21,Maybe,extra measure
+previous_day_admission_pediatric_covid_confirmed_5_11_7_day_sum,double,7-day totals,46.6395830902061,1.02381275791415,52.226694700432176,0.0,0.10990945144757092,2022-01-02,2024-04-21,Maybe,extra measure
+previous_day_admission_pediatric_covid_confirmed_unknown_7_day_sum,double,7-day totals,45.22769144236785,0.34149411807470015,54.307130435448045,0.00019131323141439785,0.12349269087799254,2021-12-26,2024-04-21,Maybe,"age band, many zeros"
+staffed_icu_pediatric_patients_confirmed_covid_7_day_avg,double,7-day averages,39.97356051141853,1.876304517096707,58.08470584634104,0.0,0.0654291251437229,2020-07-12,2024-04-21,Maybe,extra measure
+staffed_icu_pediatric_patients_confirmed_covid_7_day_coverage,double,Coverage (days reported),0.0,0.0,39.97356051141853,0.0,60.02643948858147,2019-12-29,2024-04-21,Keep,reliability signal
+staffed_icu_pediatric_patients_confirmed_covid_7_day_sum,double,7-day totals,39.97356051141853,0.9649839392542228,58.08470584634104,0.0,0.9767497029862042,2020-07-12,2024-04-21,Maybe,extra measure
+staffed_pediatric_icu_bed_occupancy_7_day_avg,double,7-day averages,19.073546545552638,3.388252984964693,71.19071442100007,9.565661570719892e-05,6.347390391866901,2020-04-05,2024-04-21,Maybe,extra measure
+staffed_pediatric_icu_bed_occupancy_7_day_coverage,double,Coverage (days reported),0.0,0.0,19.073546545552638,0.0,80.92645345444737,2019-12-29,2024-04-21,Keep,reliability signal
+staffed_pediatric_icu_bed_occupancy_7_day_sum,double,7-day totals,19.073546545552638,0.8228382083133251,71.19071442100007,9.565661570719892e-05,8.912805168518267,2020-04-05,2024-04-21,Maybe,extra measure
+total_staffed_pediatric_icu_beds_7_day_avg,double,7-day averages,19.23951077380463,1.4217442792560977,70.56818116597762,0.0,8.770563780961652,2020-04-05,2024-04-21,Maybe,extra measure
+total_staffed_pediatric_icu_beds_7_day_coverage,double,Coverage (days reported),0.0,0.0,19.23951077380463,0.0,80.76048922619538,2019-12-29,2024-04-21,Keep,reliability signal
+total_staffed_pediatric_icu_beds_7_day_sum,double,7-day totals,19.23951077380463,0.34445947316162334,70.56818116597762,0.0,9.847848587056134,2020-04-05,2024-04-21,Maybe,extra measure

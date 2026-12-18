@@ -1,9 +1,0 @@
-Check,Found,Note
-Data rows,"1,698,334","169.8% of the ~1,000,000 expected"
-Distinct hospitals,"7,704",
-States / territories,56,expected about 50+
-Distinct weeks,336,
-First to last week,2020-07-31  to  2024-02-18,expected 2020 to 2024
-Rows per hospital (min / median / max),1 / 245 / 372,
-Week date falls on,Sunday (54% of rows),
-Duplicate hospital-week rows,12128,should be 0

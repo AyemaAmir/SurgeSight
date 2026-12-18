@@ -1,11 +1,11 @@
 Decision,What was compared,Measured result,Course week
-Why Parquet?,Size on disk,CSV 484 MB → Parquet 78 MB,"W4, W15"
-Why Parquet?,"Same question, CSV → Parquet (Spark)",6.7× faster,W14
-Why partition by year?,One year instead of all,1.7× faster,"W4, W14"
-Why columnar?,2 columns instead of all,4.7× faster,W14
-Why Spark (not pandas)?,"Same CSV question, pandas → Spark",0.7× faster,W2
-Why cache?,"Same query, disk → memory",0.8 s → 1.1 s,W13-14
-Why broadcast?,Join to a small table,Shuffle join (sort-merge): 11.1 s vs Broadcast join: 5.0 s,W8
-MapReduce idea,Combiner (reduceByKey) vs none (groupByKey),5.2 s vs 6.2 s,W7
-Does it scale?,10% → 100% of hospitals,9.1 s → 19.7 s → 33.3 s,W3
+Why Parquet?,Size on disk,CSV 484 MB → Parquet 100 MB,"W4, W15"
+Why Parquet?,"Same question, CSV → Parquet (Spark)",2.1× faster,W14
+Why partition by year?,One year instead of all,2.8× faster,"W4, W14"
+Why columnar?,2 columns instead of all,8.1× faster,W14
+Why Spark (not pandas)?,"Same CSV question, pandas → Spark",0.9× faster,W2
+Why cache?,"Same query, disk → memory",1.0 s → 0.9 s,W13-14
+Why broadcast?,Join to a small table,Shuffle join (sort-merge): 11.9 s vs Broadcast join: 5.7 s,W8
+MapReduce idea,Combiner (reduceByKey) vs none (groupByKey),6.1 s vs 7.1 s,W7
+Does it scale?,10% → 100% of hospitals,7.2 s → 22.2 s → 39.8 s,W3
 Why batch?,Data arrives once a week,weekly files; a streaming version was simulated in 08.5,W16
