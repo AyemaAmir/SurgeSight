@@ -1,0 +1,7 @@
+# Module 3 app only (Streamlit Community Cloud reads this file, next to streamlit_app.py)
+streamlit==1.68.0
+plotly==7.2.0
+duckdb==2.0.1
+pandas
+pyarrow
+requests
