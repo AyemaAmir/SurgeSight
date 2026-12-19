@@ -1,151 +1,151 @@
 feature,family,share_pct,target
-admissions,This week's level,11.0167,admissions
-adm_lag3,Recent history,9.5422,admissions
-state_adm_change,State and country,9.1726,admissions
-adm_change,Recent history,8.8575,admissions
-adm_roll4,Recent history,7.8775,admissions
-state_adm_growth,State and country,5.4152,admissions
-national_adm_growth,State and country,5.2876,admissions
-adm_last,This week's level,4.8655,admissions
-adm_lag2,Recent history,3.9523,admissions
-ed_visits,Patients and beds,3.8453,admissions
-adult_bed_days,Patients and beds,3.5548,admissions
-national_admissions,State and country,3.0940,admissions
-adm_accel,Recent history,3.0389,admissions
-national_adm_change,State and country,1.8382,admissions
-adm_roll2,Recent history,1.6292,admissions
-adm_lag4,Recent history,1.5564,admissions
-covid_filled_change,Recovered hidden values,1.3742,admissions
-covid_inpatients_change,Patients and beds,1.2906,admissions
-covid_filled_lag2,Recovered hidden values,1.1067,admissions
-covid_ed_change,Patients and beds,1.0931,admissions
-state,State and country,1.0836,admissions
-covid_share,Patients and beds,1.0742,admissions
-beds_available,Patients and beds,1.0266,admissions
-adm_lag1,Recent history,0.9287,admissions
-covid_ed_visits,Patients and beds,0.8511,admissions
-state_admissions,State and country,0.8345,admissions
-icu_occ_filled,Recovered hidden values,0.7302,admissions
-admissions_hidden,Reporting quality,0.6544,admissions
-covid_filled,Recovered hidden values,0.6096,admissions
-hospital_subtype,Hospital profile,0.5725,admissions
-covid_inpatients,Patients and beds,0.4787,admissions
-state_occ_change,State and country,0.4628,admissions
-suspected_admissions,Patients and beds,0.3067,admissions
-size_band,Hospital profile,0.2082,admissions
-admissions_80plus,Patients and beds,0.1265,admissions
-covid_icu_patients,Patients and beds,0.0797,admissions
-child_admissions,Patients and beds,0.0679,admissions
-occ_last_year_h1,Season,0.0671,admissions
-ed_visits_change,Patients and beds,0.0555,admissions
-icu_occupancy,This week's level,0.0542,admissions
-occ_filled_lag1,Recovered hidden values,0.0537,admissions
-admissions_70s,Patients and beds,0.0472,admissions
-reported_last4,Reporting quality,0.0281,admissions
-flu_filled,Recovered hidden values,0.0281,admissions
-occ_vs_normal,Recent history,0.0256,admissions
-state_occupancy,State and country,0.0198,admissions
-occ_filled_lag3,Recovered hidden values,0.0147,admissions
-suspected_change,Patients and beds,0.0098,admissions
-coverage_mean,Reporting quality,0.0088,admissions
-flu_admissions,Patients and beds,0.0072,admissions
-occ_min8,Recent history,0.0060,admissions
-occ_filled_roll4,Recovered hidden values,0.0060,admissions
-occ_known_max4,Recent history,0.0057,admissions
-occ_lag4,Recent history,0.0055,admissions
-occ_lag3,Recent history,0.0055,admissions
-occ_roll4,Recent history,0.0055,admissions
-occ_filled_lag4,Recovered hidden values,0.0054,admissions
-flu_inpatients,Patients and beds,0.0048,admissions
-occ_filled_lag2,Recovered hidden values,0.0042,admissions
-occ_std8,Recent history,0.0040,admissions
-occ_roll12,Recent history,0.0037,admissions
-occ_filled,Recovered hidden values,0.0036,admissions
-occ_last,This week's level,0.0027,admissions
-beds_change,Patients and beds,0.0024,admissions
-flu_filled_change,Recovered hidden values,0.0023,admissions
-occ_lag1,Recent history,0.0020,admissions
-occ_lag2,Recent history,0.0019,admissions
-pressure_weeks_12,Recent history,0.0019,admissions
-occ_max8,Recent history,0.0017,admissions
-bed_occupancy,This week's level,0.0007,admissions
-flu_admissions_change,Patients and beds,0.0002,admissions
-is_metro_micro,Hospital profile,0.0000,admissions
-was_reported,Reporting quality,0.0000,admissions
-occ_vs_normal,Recent history,23.1287,occupancy
-adult_bed_days,Patients and beds,7.8992,occupancy
-occ_filled,Recovered hidden values,7.2700,occupancy
-bed_occupancy,This week's level,5.6314,occupancy
-occ_last,This week's level,4.7398,occupancy
-holiday_now,Season,2.7759,occupancy
-occ_filled_lag3,Recovered hidden values,2.7130,occupancy
-occ_filled_lag2,Recovered hidden values,2.6715,occupancy
-week_of_year,Season,2.4473,occupancy
-state,State and country,2.2577,occupancy
-occ_roll12,Recent history,2.1088,occupancy
-occ_last_year_h1,Season,2.0219,occupancy
-covid_share,Patients and beds,1.8906,occupancy
-beds_available,Patients and beds,1.8607,occupancy
-state_adm_change,State and country,1.8465,occupancy
-beds_change,Patients and beds,1.7335,occupancy
-occ_lag2,Recent history,1.6500,occupancy
-occ_min8,Recent history,1.4856,occupancy
-holiday_h1,Season,1.4823,occupancy
-ed_visits,Patients and beds,1.4220,occupancy
-occ_roll4,Recent history,1.2705,occupancy
-national_admissions,State and country,1.2141,occupancy
-state_adm_growth,State and country,1.1119,occupancy
-occ_known_max4,Recent history,1.0378,occupancy
-occ_lag3,Recent history,1.0193,occupancy
-hospital_subtype,Hospital profile,1.0131,occupancy
-national_adm_change,State and country,0.9746,occupancy
-pressure_weeks_12,Recent history,0.9632,occupancy
-national_adm_growth,State and country,0.8767,occupancy
-month,Season,0.7869,occupancy
-occ_std8,Recent history,0.7253,occupancy
-occ_filled_lag1,Recovered hidden values,0.6725,occupancy
-adm_lag4,Recent history,0.6573,occupancy
-occ_lag1,Recent history,0.6304,occupancy
-occ_filled_roll4,Recovered hidden values,0.6067,occupancy
-admissions,This week's level,0.5598,occupancy
-adm_change,Recent history,0.5521,occupancy
-adm_last,This week's level,0.5305,occupancy
-occ_filled_lag4,Recovered hidden values,0.4939,occupancy
-ed_visits_change,Patients and beds,0.4881,occupancy
-covid_ed_change,Patients and beds,0.4645,occupancy
-covid_filled_lag2,Recovered hidden values,0.4303,occupancy
-size_band,Hospital profile,0.4300,occupancy
-occ_max8,Recent history,0.4247,occupancy
-state_admissions,State and country,0.3833,occupancy
-is_metro_micro,Hospital profile,0.3199,occupancy
-state_occ_change,State and country,0.2866,occupancy
-covid_ed_visits,Patients and beds,0.2654,occupancy
-occ_lag4,Recent history,0.2104,occupancy
-admissions_70s,Patients and beds,0.1843,occupancy
-admissions_80plus,Patients and beds,0.1729,occupancy
-covid_icu_patients,Patients and beds,0.1695,occupancy
-covid_inpatients,Patients and beds,0.1106,occupancy
-icu_occ_filled,Recovered hidden values,0.1098,occupancy
-covid_filled,Recovered hidden values,0.0970,occupancy
-adm_roll2,Recent history,0.0788,occupancy
-state_occupancy,State and country,0.0757,occupancy
-adm_roll4,Recent history,0.0718,occupancy
-adm_lag3,Recent history,0.0587,occupancy
-icu_occupancy,This week's level,0.0574,occupancy
-covid_inpatients_change,Patients and beds,0.0524,occupancy
-flu_filled_change,Recovered hidden values,0.0448,occupancy
-suspected_change,Patients and beds,0.0396,occupancy
-covid_filled_change,Recovered hidden values,0.0383,occupancy
-adm_lag1,Recent history,0.0358,occupancy
-flu_admissions_change,Patients and beds,0.0298,occupancy
-adm_accel,Recent history,0.0283,occupancy
-flu_filled,Recovered hidden values,0.0264,occupancy
-adm_lag2,Recent history,0.0258,occupancy
-flu_admissions,Patients and beds,0.0210,occupancy
-child_admissions,Patients and beds,0.0105,occupancy
-suspected_admissions,Patients and beds,0.0088,occupancy
-flu_inpatients,Patients and beds,0.0084,occupancy
-coverage_mean,Reporting quality,0.0072,occupancy
-reported_last4,Reporting quality,0.0005,occupancy
-was_reported,Reporting quality,0.0000,occupancy
-admissions_hidden,Reporting quality,0.0000,occupancy
+adm_lag3,Recent history,10.1025,admissions
+admissions,This week's level,9.9500,admissions
+adm_roll4,Recent history,8.2026,admissions
+state_adm_change,State and country,8.2011,admissions
+adm_last,This week's level,6.8247,admissions
+adm_change,Recent history,6.7522,admissions
+state_adm_growth,State and country,5.4028,admissions
+adm_lag2,Recent history,4.8340,admissions
+national_adm_growth,State and country,4.2821,admissions
+adm_accel,Recent history,3.8154,admissions
+ed_visits,Patients and beds,3.5002,admissions
+national_admissions,State and country,3.0062,admissions
+adult_bed_days,Patients and beds,2.5881,admissions
+covid_filled_lag2,Recovered hidden values,2.4183,admissions
+national_adm_change,State and country,2.4028,admissions
+adm_roll2,Recent history,2.0631,admissions
+adm_lag4,Recent history,1.2271,admissions
+beds_available,Patients and beds,1.2263,admissions
+covid_filled_change,Recovered hidden values,1.0889,admissions
+covid_share,Patients and beds,1.0836,admissions
+covid_inpatients_change,Patients and beds,1.0367,admissions
+covid_ed_change,Patients and beds,0.9569,admissions
+adm_lag1,Recent history,0.9268,admissions
+covid_inpatients,Patients and beds,0.9118,admissions
+state,State and country,0.9078,admissions
+size_band,Hospital profile,0.8375,admissions
+hospital_subtype,Hospital profile,0.8344,admissions
+state_admissions,State and country,0.8262,admissions
+covid_ed_visits,Patients and beds,0.7934,admissions
+covid_filled,Recovered hidden values,0.6687,admissions
+admissions_hidden,Reporting quality,0.6657,admissions
+icu_occ_filled,Recovered hidden values,0.4012,admissions
+state_occ_change,State and country,0.3026,admissions
+suspected_admissions,Patients and beds,0.1987,admissions
+ed_visits_change,Patients and beds,0.0966,admissions
+admissions_80plus,Patients and beds,0.0952,admissions
+child_admissions,Patients and beds,0.0834,admissions
+icu_occupancy,This week's level,0.0651,admissions
+occ_filled_lag1,Recovered hidden values,0.0385,admissions
+covid_icu_patients,Patients and beds,0.0382,admissions
+coverage_mean,Reporting quality,0.0379,admissions
+admissions_70s,Patients and beds,0.0352,admissions
+occ_last_year_h1,Season,0.0288,admissions
+occ_vs_normal,Recent history,0.0270,admissions
+occ_min8,Recent history,0.0226,admissions
+bed_occupancy,This week's level,0.0222,admissions
+flu_filled,Recovered hidden values,0.0207,admissions
+occ_filled_roll4,Recovered hidden values,0.0201,admissions
+occ_filled_lag4,Recovered hidden values,0.0181,admissions
+occ_lag1,Recent history,0.0140,admissions
+occ_last,This week's level,0.0130,admissions
+occ_lag2,Recent history,0.0128,admissions
+occ_lag4,Recent history,0.0122,admissions
+state_occupancy,State and country,0.0104,admissions
+suspected_change,Patients and beds,0.0096,admissions
+occ_roll12,Recent history,0.0092,admissions
+occ_std8,Recent history,0.0083,admissions
+occ_filled_lag2,Recovered hidden values,0.0054,admissions
+occ_roll4,Recent history,0.0035,admissions
+occ_lag3,Recent history,0.0035,admissions
+flu_admissions,Patients and beds,0.0025,admissions
+occ_max8,Recent history,0.0014,admissions
+occ_filled_lag3,Recovered hidden values,0.0012,admissions
+is_metro_micro,Hospital profile,0.0008,admissions
+beds_change,Patients and beds,0.0006,admissions
+occ_filled,Recovered hidden values,0.0005,admissions
+reported_last4,Reporting quality,0.0004,admissions
+flu_filled_change,Recovered hidden values,0.0004,admissions
+flu_admissions_change,Patients and beds,0.0003,admissions
+was_reported,Reporting quality,0.0001,admissions
+flu_inpatients,Patients and beds,0.0000,admissions
+occ_known_max4,Recent history,0.0000,admissions
+pressure_weeks_12,Recent history,0.0000,admissions
+occ_vs_normal,Recent history,21.2943,occupancy
+occ_last,This week's level,8.4264,occupancy
+adult_bed_days,Patients and beds,6.8324,occupancy
+occ_filled,Recovered hidden values,6.3284,occupancy
+bed_occupancy,This week's level,4.7482,occupancy
+occ_filled_lag2,Recovered hidden values,3.1000,occupancy
+week_of_year,Season,2.7084,occupancy
+occ_filled_lag3,Recovered hidden values,2.6636,occupancy
+beds_available,Patients and beds,2.5350,occupancy
+holiday_now,Season,2.3683,occupancy
+state,State and country,2.2454,occupancy
+state_adm_change,State and country,1.8868,occupancy
+occ_roll12,Recent history,1.8349,occupancy
+occ_last_year_h1,Season,1.7623,occupancy
+beds_change,Patients and beds,1.7124,occupancy
+occ_lag2,Recent history,1.5769,occupancy
+occ_min8,Recent history,1.5697,occupancy
+covid_share,Patients and beds,1.5175,occupancy
+national_admissions,State and country,1.4827,occupancy
+holiday_h1,Season,1.3668,occupancy
+occ_known_max4,Recent history,1.3426,occupancy
+state_adm_growth,State and country,1.2327,occupancy
+size_band,Hospital profile,1.1665,occupancy
+national_adm_change,State and country,1.1339,occupancy
+hospital_subtype,Hospital profile,1.1170,occupancy
+ed_visits,Patients and beds,1.1089,occupancy
+occ_roll4,Recent history,1.0368,occupancy
+pressure_weeks_12,Recent history,0.9834,occupancy
+month,Season,0.9628,occupancy
+occ_lag1,Recent history,0.8841,occupancy
+occ_lag3,Recent history,0.8741,occupancy
+occ_filled_lag1,Recovered hidden values,0.8712,occupancy
+is_metro_micro,Hospital profile,0.6745,occupancy
+adm_lag4,Recent history,0.6524,occupancy
+admissions,This week's level,0.6275,occupancy
+occ_filled_roll4,Recovered hidden values,0.6180,occupancy
+adm_change,Recent history,0.5945,occupancy
+occ_std8,Recent history,0.5515,occupancy
+ed_visits_change,Patients and beds,0.5380,occupancy
+occ_filled_lag4,Recovered hidden values,0.4560,occupancy
+adm_last,This week's level,0.4171,occupancy
+covid_filled_lag2,Recovered hidden values,0.3869,occupancy
+state_occ_change,State and country,0.3745,occupancy
+state_admissions,State and country,0.3496,occupancy
+covid_ed_change,Patients and beds,0.3490,occupancy
+national_adm_growth,State and country,0.3384,occupancy
+occ_max8,Recent history,0.3303,occupancy
+covid_ed_visits,Patients and beds,0.2194,occupancy
+admissions_70s,Patients and beds,0.1876,occupancy
+covid_icu_patients,Patients and beds,0.1448,occupancy
+admissions_80plus,Patients and beds,0.1427,occupancy
+occ_lag4,Recent history,0.1383,occupancy
+adm_roll4,Recent history,0.1371,occupancy
+covid_inpatients,Patients and beds,0.1349,occupancy
+covid_filled_change,Recovered hidden values,0.1313,occupancy
+state_occupancy,State and country,0.1253,occupancy
+adm_lag3,Recent history,0.0981,occupancy
+icu_occ_filled,Recovered hidden values,0.0819,occupancy
+adm_roll2,Recent history,0.0806,occupancy
+covid_filled,Recovered hidden values,0.0683,occupancy
+coverage_mean,Reporting quality,0.0561,occupancy
+icu_occupancy,This week's level,0.0417,occupancy
+covid_inpatients_change,Patients and beds,0.0414,occupancy
+adm_lag1,Recent history,0.0303,occupancy
+flu_admissions_change,Patients and beds,0.0300,occupancy
+flu_filled,Recovered hidden values,0.0267,occupancy
+adm_accel,Recent history,0.0234,occupancy
+suspected_change,Patients and beds,0.0228,occupancy
+flu_filled_change,Recovered hidden values,0.0209,occupancy
+reported_last4,Reporting quality,0.0170,occupancy
+was_reported,Reporting quality,0.0153,occupancy
+child_admissions,Patients and beds,0.0109,occupancy
+flu_admissions,Patients and beds,0.0100,occupancy
+adm_lag2,Recent history,0.0092,occupancy
+flu_inpatients,Patients and beds,0.0092,occupancy
+suspected_admissions,Patients and beds,0.0089,occupancy
+admissions_hidden,Reporting quality,0.0030,occupancy

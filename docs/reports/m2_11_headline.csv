@@ -1,0 +1,14 @@
+What,Result
+Rows / hospitals / weeks,"1,045,406 / 5,172 / Dec 2019 to Apr 2024"
+"admissions, 1 week(s) ahead: simple guess → LightGBM",47.90% → 41.14% (better by 14%)
+"admissions, 2 week(s) ahead: simple guess → LightGBM",53.29% → 45.38% (better by 15%)
+"admissions, 4 week(s) ahead: simple guess → LightGBM",63.20% → 55.28% (better by 13%)
+"occupancy, 1 week(s) ahead: simple guess → LightGBM",7.54% → 6.55% (better by 13%)
+"occupancy, 2 week(s) ahead: simple guess → LightGBM",9.29% → 7.65% (better by 18%)
+"occupancy, 4 week(s) ahead: simple guess → LightGBM",10.22% → 8.35% (better by 18%)
+"Alerts, not full yet: Simple rule: under pressure now","precision no alerts raised, recall 0%"
+"Alerts, not full yet: Simple rule: nearly full now","precision 31%, recall 54%"
+"Alerts, not full yet: Forecast at or above 85%","precision 66%, recall 16%"
+"Alerts, not full yet: Alert model","precision 44%, recall 54%"
+Watch list of 50 per week: share that reach 85%,"model 58%, fullest hospitals 43%"
+Admissions error with -999999 left in,"1,738% (full cleaning: 41.1%)"

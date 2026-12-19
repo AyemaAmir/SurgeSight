@@ -1,26 +1,26 @@
 admissions: average miss per hospital
-|--- average_level <= 4.106
-|   |--- average_level <= 0.609
-|   |   |--- average_level <= 0.226
-|   |   |   |--- value: [0.046]
-|   |   |--- average_level >  0.226
-|   |   |   |--- value: [0.495]
-|   |--- average_level >  0.609
-|   |   |--- average_level <= 2.409
-|   |   |   |--- value: [0.982]
-|   |   |--- average_level >  2.409
-|   |   |   |--- value: [1.680]
-|--- average_level >  4.106
-|   |--- average_level <= 14.136
-|   |   |--- average_level <= 6.833
-|   |   |   |--- value: [2.377]
-|   |   |--- average_level >  6.833
-|   |   |   |--- value: [3.352]
-|   |--- average_level >  14.136
-|   |   |--- average_level <= 20.576
-|   |   |   |--- value: [4.865]
-|   |   |--- average_level >  20.576
-|   |   |   |--- value: [6.762]
+|--- average_level <= 3.726
+|   |--- average_level <= 0.594
+|   |   |--- average_level <= 0.212
+|   |   |   |--- value: [0.051]
+|   |   |--- average_level >  0.212
+|   |   |   |--- value: [0.466]
+|   |--- average_level >  0.594
+|   |   |--- average_level <= 2.131
+|   |   |   |--- value: [0.933]
+|   |   |--- average_level >  2.131
+|   |   |   |--- value: [1.548]
+|--- average_level >  3.726
+|   |--- average_level <= 12.726
+|   |   |--- average_level <= 6.821
+|   |   |   |--- value: [2.249]
+|   |   |--- average_level >  6.821
+|   |   |   |--- value: [3.166]
+|   |--- average_level >  12.726
+|   |   |--- average_level <= 18.107
+|   |   |   |--- value: [4.416]
+|   |   |--- average_level >  18.107
+|   |   |   |--- value: [6.121]
 
 occupancy: average miss per hospital
 |--- size_very large <= 0.500
@@ -28,19 +28,19 @@ occupancy: average miss per hospital
 |   |   |--- average_level <= 0.293
 |   |   |   |--- value: [0.036]
 |   |   |--- average_level >  0.293
-|   |   |   |--- value: [0.064]
+|   |   |   |--- value: [0.063]
 |   |--- size_large >  0.500
-|   |   |--- average_level <= 0.894
+|   |   |--- average_level <= 0.901
 |   |   |   |--- value: [0.040]
-|   |   |--- average_level >  0.894
-|   |   |   |--- value: [0.021]
+|   |   |--- average_level >  0.901
+|   |   |   |--- value: [0.019]
 |--- size_very large >  0.500
-|   |--- average_level <= 0.912
-|   |   |--- average_level <= 0.802
-|   |   |   |--- value: [0.028]
-|   |   |--- average_level >  0.802
+|   |--- average_level <= 0.900
+|   |   |--- average_level <= 0.805
+|   |   |   |--- value: [0.027]
+|   |   |--- average_level >  0.805
 |   |   |   |--- value: [0.023]
-|   |--- average_level >  0.912
+|   |--- average_level >  0.900
 |   |   |--- average_level <= 0.965
 |   |   |   |--- value: [0.017]
 |   |   |--- average_level >  0.965

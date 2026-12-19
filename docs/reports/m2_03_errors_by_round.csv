@@ -1,127 +1,127 @@
 target,round,h,model,forecasts,mae,wape,bias_pct,better_than_simple_guess_pct,wape_not_hidden
-admissions,test 1,1,Same as this week,58929,1.4288,49.4004,-6.5315,0.0000,46.4138
-admissions,test 1,1,4-week average,58929,1.4062,48.6194,-17.4279,1.5808,46.4935
-admissions,test 1,1,LightGBM,58929,1.2761,44.1218,-12.8190,10.6853,40.9249
-admissions,test 1,2,Same as this week,58897,1.6309,53.4418,-11.3674,0.0000,50.8794
-admissions,test 1,2,4-week average,58897,1.6141,52.8910,-21.7053,1.0306,51.1103
-admissions,test 1,2,LightGBM,58897,1.4512,47.5546,-8.4385,11.0161,43.6596
-admissions,test 1,4,Same as this week,58855,1.9919,60.5719,-17.7006,0.0000,58.0786
-admissions,test 1,4,4-week average,58855,1.9851,60.3630,-27.3094,0.3447,58.7165
-admissions,test 1,4,LightGBM,58855,1.7754,53.9886,-11.5199,10.8684,50.3766
-admissions,test 2,1,Same as this week,58737,1.7849,46.8428,-4.5914,0.0000,43.5393
-admissions,test 2,1,4-week average,58737,1.7372,45.5924,-7.3337,2.6695,42.4079
-admissions,test 2,1,LightGBM,58737,1.5738,41.3032,-11.6160,11.8259,38.4068
-admissions,test 2,2,Same as this week,58697,2.0347,49.6936,-11.1771,0.0000,46.7479
-admissions,test 2,2,4-week average,58697,1.9998,48.8396,-13.7302,1.7185,46.1648
-admissions,test 2,2,LightGBM,58697,1.8231,44.5256,-15.7896,10.3996,41.4710
-admissions,test 2,4,Same as this week,58610,2.4704,53.1804,-21.6398,0.0000,51.1117
-admissions,test 2,4,4-week average,58610,2.4561,52.8732,-23.8868,0.5777,51.0053
-admissions,test 2,4,LightGBM,58610,2.2353,48.1204,-22.2516,9.5148,45.7910
-admissions,test 3,1,Same as this week,43647,2.1157,42.8392,5.3258,0.0000,39.5515
-admissions,test 3,1,4-week average,43647,2.2266,45.0860,8.1370,-5.2447,41.6163
-admissions,test 3,1,LightGBM,43647,1.7601,35.6405,-4.0729,16.8039,33.2145
-admissions,test 3,2,Same as this week,38765,2.3672,50.2637,14.3248,0.0000,46.5116
-admissions,test 3,2,4-week average,38765,2.4684,52.4122,16.7768,-4.2744,48.4590
-admissions,test 3,2,LightGBM,38765,1.9297,40.9741,2.0160,18.4818,38.0530
-admissions,test 3,4,Same as this week,29009,2.9085,70.4108,41.4100,0.0000,65.1522
-admissions,test 3,4,4-week average,29009,2.8448,68.8682,39.8865,2.1908,63.4675
-admissions,test 3,4,LightGBM,29009,2.3583,57.0895,29.0293,18.9194,52.0882
-admissions,validation 1,1,Same as this week,64996,2.4542,36.5437,3.2294,0.0000,33.8021
-admissions,validation 1,1,4-week average,64996,2.4182,36.0081,5.7176,1.4657,33.2398
-admissions,validation 1,1,LightGBM,64996,2.0884,31.0965,-3.8349,14.9062,28.9832
-admissions,validation 1,2,Same as this week,64980,2.6491,41.1600,7.7353,0.0000,38.0866
-admissions,validation 1,2,4-week average,64980,2.6499,41.1721,10.3329,-0.0293,38.0594
-admissions,validation 1,2,LightGBM,64980,2.2453,34.8847,2.0183,15.2460,32.3231
-admissions,validation 1,4,Same as this week,64945,2.9998,51.4178,18.9077,0.0000,47.6207
-admissions,validation 1,4,4-week average,64945,3.0272,51.8868,21.7737,-0.9122,47.8045
-admissions,validation 1,4,LightGBM,64945,2.5764,44.1596,15.0386,14.1161,40.1426
-admissions,validation 2,1,Same as this week,64548,2.2583,37.8561,-5.0618,0.0000,35.2838
-admissions,validation 2,1,4-week average,64548,2.2582,37.8537,-10.8998,0.0064,35.5319
-admissions,validation 2,1,LightGBM,64548,2.0628,34.5793,-2.0160,8.6559,32.1520
-admissions,validation 2,2,Same as this week,64395,2.6108,42.1638,-8.3943,0.0000,39.7756
-admissions,validation 2,2,4-week average,64395,2.5775,41.6265,-14.0257,1.2743,39.5024
-admissions,validation 2,2,LightGBM,64395,2.5111,40.5535,2.1122,3.8192,37.7455
-admissions,validation 2,4,Same as this week,64116,3.2160,50.1978,-11.2401,0.0000,48.0334
-admissions,validation 2,4,4-week average,64116,3.1133,48.5947,-16.6751,3.1936,46.6761
-admissions,validation 2,4,LightGBM,64116,2.9478,46.0121,-4.6808,8.3384,43.4153
-admissions,validation 3,1,Same as this week,63831,2.0339,44.1602,9.6808,0.0000,40.6046
-admissions,validation 3,1,4-week average,63831,2.1521,46.7264,21.7549,-5.8111,42.6846
-admissions,validation 3,1,LightGBM,63831,1.6938,36.7764,-2.7440,16.7206,34.2095
-admissions,validation 3,2,Same as this week,63812,2.2400,52.7808,19.0191,0.0000,48.6758
-admissions,validation 3,2,4-week average,63812,2.3735,55.9259,32.1358,-5.9588,51.3547
-admissions,validation 3,2,LightGBM,63812,1.8036,42.4981,1.2450,19.4819,39.2602
-admissions,validation 3,4,Same as this week,63792,2.5370,68.8145,37.0583,0.0000,63.5374
-admissions,validation 3,4,4-week average,63792,2.7436,74.4174,52.1559,-8.1420,68.5151
-admissions,validation 3,4,LightGBM,63792,2.1684,58.8162,29.0100,14.5294,52.5476
-admissions,validation 4,1,Same as this week,59114,1.0916,62.7009,7.2041,0.0000,62.0457
-admissions,validation 4,1,4-week average,59114,1.1103,63.7757,20.9372,-1.7142,62.2780
-admissions,validation 4,1,LightGBM,59114,0.9111,52.3340,-6.2713,16.5339,53.1745
-admissions,validation 4,2,Same as this week,54165,1.1666,70.2239,15.5904,0.0000,70.5273
-admissions,validation 4,2,4-week average,54165,1.1970,72.0509,30.6886,-2.6016,71.4330
-admissions,validation 4,2,LightGBM,54165,0.9639,58.0220,2.3091,17.3758,58.3303
-admissions,validation 4,4,Same as this week,44286,1.2819,82.8164,31.7748,0.0000,84.7409
-admissions,validation 4,4,4-week average,44286,1.3634,88.0847,49.8364,-6.3615,88.9721
-admissions,validation 4,4,LightGBM,44286,1.3061,84.3847,46.9051,-1.8937,81.9206
-occupancy,test 1,1,Same as this week,52888,0.0488,7.6348,-0.6867,0.0000,
-occupancy,test 1,1,4-week average,52888,0.0480,7.5040,-0.5526,1.7131,
-occupancy,test 1,1,LightGBM,52888,0.0426,6.6535,-0.2623,12.8534,
-occupancy,test 1,2,Same as this week,52858,0.0600,9.3726,-0.8607,0.0000,
-occupancy,test 1,2,4-week average,52858,0.0534,8.3491,-0.6287,10.9198,
-occupancy,test 1,2,LightGBM,52858,0.0497,7.7622,0.4362,17.1817,
-occupancy,test 1,4,Same as this week,52857,0.0662,10.3489,-1.0208,0.0000,
-occupancy,test 1,4,4-week average,52857,0.0583,9.1026,-0.7664,12.0430,
-occupancy,test 1,4,LightGBM,52857,0.0550,8.5866,1.6506,17.0292,
-occupancy,test 2,1,Same as this week,52994,0.0499,7.6958,-0.6160,0.0000,
-occupancy,test 2,1,4-week average,52994,0.0499,7.6917,-0.8317,0.0533,
-occupancy,test 2,1,LightGBM,52994,0.0433,6.6693,-0.3464,13.3387,
-occupancy,test 2,2,Same as this week,52967,0.0621,9.5716,-0.8163,0.0000,
-occupancy,test 2,2,4-week average,52967,0.0557,8.5794,-0.9415,10.3663,
-occupancy,test 2,2,LightGBM,52967,0.0506,7.7990,-0.0339,18.5197,
-occupancy,test 2,4,Same as this week,52982,0.0685,10.4520,-1.9492,0.0000,
-occupancy,test 2,4,4-week average,52982,0.0614,9.3748,-1.9936,10.3063,
-occupancy,test 2,4,LightGBM,52982,0.0557,8.4964,-0.4522,18.7106,
-occupancy,test 3,1,Same as this week,39562,0.0496,7.4519,-0.3694,0.0000,
-occupancy,test 3,1,4-week average,39562,0.0501,7.5272,-0.1014,-1.0097,
-occupancy,test 3,1,LightGBM,39562,0.0428,6.4397,-0.5918,13.5836,
-occupancy,test 3,2,Same as this week,35184,0.0612,9.1665,-0.9433,0.0000,
-occupancy,test 3,2,4-week average,35184,0.0553,8.2807,-0.6652,9.6630,
-occupancy,test 3,2,LightGBM,35184,0.0503,7.5389,-1.2663,17.7557,
-occupancy,test 3,4,Same as this week,26316,0.0682,10.2518,-0.4953,0.0000,
-occupancy,test 3,4,4-week average,26316,0.0598,8.9894,-0.5181,12.3141,
-occupancy,test 3,4,LightGBM,26316,0.0543,8.1605,-0.7852,20.3996,
-occupancy,validation 1,1,Same as this week,58368,0.0482,7.3244,-0.4952,0.0000,
-occupancy,validation 1,1,4-week average,58368,0.0481,7.2949,-0.3360,0.4023,
-occupancy,validation 1,1,LightGBM,58368,0.0424,6.4383,0.1567,12.0984,
-occupancy,validation 1,2,Same as this week,58357,0.0593,9.0133,-0.6135,0.0000,
-occupancy,validation 1,2,4-week average,58357,0.0532,8.0761,-0.3569,10.3989,
-occupancy,validation 1,2,LightGBM,58357,0.0500,7.5902,0.8273,15.7888,
-occupancy,validation 1,4,Same as this week,58328,0.0651,9.8850,-0.6943,0.0000,
-occupancy,validation 1,4,4-week average,58328,0.0572,8.6909,-0.3941,12.0798,
-occupancy,validation 1,4,LightGBM,58328,0.0556,8.4427,1.8057,14.5916,
-occupancy,validation 2,1,Same as this week,58625,0.0512,7.6803,-0.7822,0.0000,
-occupancy,validation 2,1,4-week average,58625,0.0518,7.7640,-0.7014,-1.0895,
-occupancy,validation 2,1,LightGBM,58625,0.0447,6.7053,-0.8068,12.6947,
-occupancy,validation 2,2,Same as this week,58597,0.0647,9.6605,-1.3325,0.0000,
-occupancy,validation 2,2,4-week average,58597,0.0583,8.7107,-1.1573,9.8324,
-occupancy,validation 2,2,LightGBM,58597,0.0533,7.9653,-0.5960,17.5477,
-occupancy,validation 2,4,Same as this week,58504,0.0717,10.6746,-1.6708,0.0000,
-occupancy,validation 2,4,4-week average,58504,0.0654,9.7337,-1.4798,8.8150,
-occupancy,validation 2,4,LightGBM,58504,0.0605,9.0029,0.2230,15.6606,
-occupancy,validation 3,1,Same as this week,58046,0.0482,7.2573,0.1785,0.0000,
-occupancy,validation 3,1,4-week average,58046,0.0486,7.3193,0.6144,-0.8536,
-occupancy,validation 3,1,LightGBM,58046,0.0427,6.4278,0.1260,11.4304,
-occupancy,validation 3,2,Same as this week,57954,0.0593,8.9663,0.4958,0.0000,
-occupancy,validation 3,2,4-week average,57954,0.0536,8.1019,1.0392,9.6401,
-occupancy,validation 3,2,LightGBM,57954,0.0500,7.5597,0.1525,15.6875,
-occupancy,validation 3,4,Same as this week,57857,0.0655,9.9635,1.0305,0.0000,
-occupancy,validation 3,4,4-week average,57857,0.0579,8.8083,1.6031,11.5938,
-occupancy,validation 3,4,LightGBM,57857,0.0548,8.3370,0.5791,16.3241,
-occupancy,validation 4,1,Same as this week,53244,0.0494,7.7044,-0.1638,0.0000,
-occupancy,validation 4,1,4-week average,53244,0.0486,7.5817,0.4926,1.5927,
-occupancy,validation 4,1,LightGBM,53244,0.0432,6.7359,0.1842,12.5709,
-occupancy,validation 4,2,Same as this week,48770,0.0603,9.4138,-0.1139,0.0000,
-occupancy,validation 4,2,4-week average,48770,0.0538,8.4094,0.6650,10.6692,
-occupancy,validation 4,2,LightGBM,48770,0.0502,7.8392,0.2752,16.7264,
-occupancy,validation 4,4,Same as this week,39830,0.0664,10.3901,0.3199,0.0000,
-occupancy,validation 4,4,4-week average,39830,0.0587,9.1938,1.2333,11.5141,
-occupancy,validation 4,4,LightGBM,39830,0.0551,8.6292,1.3718,16.9484,
+admissions,test 1,1,Same as this week,58477,1.4362,49.3272,-6.5351,0.0000,46.3459
+admissions,test 1,1,4-week average,58477,1.4137,48.5543,-17.4412,1.5669,46.4230
+admissions,test 1,1,LightGBM,58477,1.2811,43.9998,-12.4686,10.8001,40.5806
+admissions,test 1,2,Same as this week,58455,1.6405,53.4022,-11.3812,0.0000,50.8257
+admissions,test 1,2,4-week average,58455,1.6233,52.8402,-21.7244,1.0523,51.0500
+admissions,test 1,2,LightGBM,58455,1.4665,47.7371,-7.3392,10.6084,43.7040
+admissions,test 1,4,Same as this week,58434,2.0034,60.5287,-17.7178,0.0000,58.0287
+admissions,test 1,4,4-week average,58434,1.9961,60.3092,-27.3285,0.3628,58.6533
+admissions,test 1,4,LightGBM,58434,1.7792,53.7556,-10.3200,11.1899,49.8383
+admissions,test 2,1,Same as this week,58475,1.7907,46.7986,-4.5945,0.0000,43.4916
+admissions,test 2,1,4-week average,58475,1.7432,45.5576,-7.3404,2.6517,42.3767
+admissions,test 2,1,LightGBM,58475,1.5791,41.2688,-11.5836,11.8162,38.3773
+admissions,test 2,2,Same as this week,58455,2.0408,49.6477,-11.1845,0.0000,46.7114
+admissions,test 2,2,4-week average,58455,2.0063,48.8081,-13.7389,1.6912,46.1387
+admissions,test 2,2,LightGBM,58455,1.8260,44.4206,-16.4180,10.5283,41.4540
+admissions,test 2,4,Same as this week,58420,2.4776,53.1605,-21.6462,0.0000,51.0913
+admissions,test 2,4,4-week average,58420,2.4633,52.8545,-23.8995,0.5755,50.9850
+admissions,test 2,4,LightGBM,58420,2.2387,48.0345,-22.1240,9.6425,45.6922
+admissions,test 3,1,Same as this week,87284,1.6278,47.9031,7.6273,0.0000,44.0066
+admissions,test 3,1,4-week average,87284,1.7436,51.3088,16.0471,-7.1096,46.7197
+admissions,test 3,1,LightGBM,87284,1.3387,39.3952,-4.5435,17.7607,36.6823
+admissions,test 3,2,Same as this week,82406,1.8084,56.5356,18.9261,0.0000,52.0503
+admissions,test 3,2,4-week average,82406,1.9469,60.8660,27.9713,-7.6596,55.4684
+admissions,test 3,2,LightGBM,82406,1.4282,44.6516,2.0903,21.0204,41.5422
+admissions,test 3,4,Same as this week,72641,2.1942,79.3887,49.2013,0.0000,73.4207
+admissions,test 3,4,4-week average,72641,2.3533,85.1455,59.7916,-7.2515,77.5501
+admissions,test 3,4,LightGBM,72641,1.8399,66.5675,37.9363,16.1499,60.0008
+admissions,validation 1,1,Same as this week,64965,2.4555,36.5438,3.2303,0.0000,33.8007
+admissions,validation 1,1,4-week average,64965,2.4196,36.0091,5.7186,1.4631,33.2397
+admissions,validation 1,1,LightGBM,64965,2.0940,31.1644,-3.8678,14.7204,29.0699
+admissions,validation 1,2,Same as this week,64950,2.6508,41.1643,7.7366,0.0000,38.0887
+admissions,validation 1,2,4-week average,64950,2.6514,41.1742,10.3342,-0.0241,38.0607
+admissions,validation 1,2,LightGBM,64950,2.2537,34.9980,0.9925,14.9797,32.4283
+admissions,validation 1,4,Same as this week,64917,3.0014,51.4214,18.9110,0.0000,47.6235
+admissions,validation 1,4,4-week average,64917,3.0288,51.8904,21.7769,-0.9121,47.8069
+admissions,validation 1,4,LightGBM,64917,2.4765,42.4277,10.2711,17.4902,38.7187
+admissions,validation 2,1,Same as this week,64381,2.2620,37.8408,-5.0595,0.0000,35.2698
+admissions,validation 2,1,4-week average,64381,2.2623,37.8458,-10.9031,-0.0130,35.5257
+admissions,validation 2,1,LightGBM,64381,2.0477,34.2561,-3.0102,9.4732,31.8932
+admissions,validation 2,2,Same as this week,64181,2.6165,42.1446,-8.4042,0.0000,39.7592
+admissions,validation 2,2,4-week average,64181,2.5838,41.6171,-14.0383,1.2517,39.4953
+admissions,validation 2,2,LightGBM,64181,2.5356,40.8418,2.6554,3.0914,37.9854
+admissions,validation 2,4,Same as this week,63808,3.2266,50.1654,-11.2651,0.0000,48.0114
+admissions,validation 2,4,4-week average,63808,3.1244,48.5759,-16.6984,3.1686,46.6653
+admissions,validation 2,4,LightGBM,63808,2.9358,45.6447,-6.6915,9.0117,43.1498
+admissions,validation 3,1,Same as this week,63169,2.0475,44.0753,9.6850,0.0000,40.5270
+admissions,validation 3,1,4-week average,63169,2.1665,46.6376,21.7581,-5.8135,42.6058
+admissions,validation 3,1,LightGBM,63169,1.7024,36.6482,-2.7881,16.8511,33.9558
+admissions,validation 3,2,Same as this week,63151,2.2548,52.6771,19.0317,0.0000,48.5826
+admissions,validation 3,2,4-week average,63151,2.3896,55.8285,32.1478,-5.9824,51.2620
+admissions,validation 3,2,LightGBM,63151,1.8181,42.4766,0.3656,19.3643,39.3658
+admissions,validation 3,4,Same as this week,63133,2.5546,68.7101,37.0823,0.0000,63.4103
+admissions,validation 3,4,4-week average,63133,2.7636,74.3324,52.1794,-8.1827,68.4011
+admissions,validation 3,4,LightGBM,63133,2.1530,57.9081,27.3653,15.7210,51.8302
+admissions,validation 4,1,Same as this week,58528,1.0985,62.6076,7.2128,0.0000,61.8410
+admissions,validation 4,1,4-week average,58528,1.1170,63.6646,20.9501,-1.6882,62.0595
+admissions,validation 4,1,LightGBM,58528,0.9202,52.4477,-5.3010,16.2279,53.1345
+admissions,validation 4,2,Same as this week,53630,1.1744,70.1432,15.5949,0.0000,70.3396
+admissions,validation 4,2,4-week average,53630,1.2046,71.9443,30.6981,-2.5678,71.1856
+admissions,validation 4,2,LightGBM,53630,0.9653,57.6541,2.0780,17.8052,58.4699
+admissions,validation 4,4,Same as this week,43853,1.2903,82.7085,31.7372,0.0000,84.4588
+admissions,validation 4,4,4-week average,43853,1.3724,87.9699,49.8181,-6.3614,88.6601
+admissions,validation 4,4,LightGBM,43853,1.2941,82.9469,44.8742,-0.2882,80.6796
+occupancy,test 1,1,Same as this week,52571,0.0489,7.6269,-0.6904,0.0000,
+occupancy,test 1,1,4-week average,52571,0.0480,7.4948,-0.5598,1.7311,
+occupancy,test 1,1,LightGBM,52571,0.0425,6.6405,-0.1184,12.9333,
+occupancy,test 1,2,Same as this week,52549,0.0600,9.3650,-0.8693,0.0000,
+occupancy,test 1,2,4-week average,52549,0.0534,8.3397,-0.6375,10.9489,
+occupancy,test 1,2,LightGBM,52549,0.0498,7.7671,0.6152,17.0627,
+occupancy,test 1,4,Same as this week,52577,0.0662,10.3397,-1.0283,0.0000,
+occupancy,test 1,4,4-week average,52577,0.0583,9.0930,-0.7728,12.0569,
+occupancy,test 1,4,LightGBM,52577,0.0551,8.5995,1.6880,16.8298,
+occupancy,test 2,1,Same as this week,52835,0.0499,7.6997,-0.6182,0.0000,
+occupancy,test 2,1,4-week average,52835,0.0499,7.6973,-0.8349,0.0309,
+occupancy,test 2,1,LightGBM,52835,0.0432,6.6652,-0.3227,13.4359,
+occupancy,test 2,2,Same as this week,52827,0.0622,9.5793,-0.8161,0.0000,
+occupancy,test 2,2,4-week average,52827,0.0557,8.5865,-0.9455,10.3634,
+occupancy,test 2,2,LightGBM,52827,0.0507,7.8108,-0.1655,18.4618,
+occupancy,test 2,4,Same as this week,52881,0.0685,10.4544,-1.9461,0.0000,
+occupancy,test 2,4,4-week average,52881,0.0614,9.3801,-1.9965,10.2757,
+occupancy,test 2,4,LightGBM,52881,0.0557,8.5053,-0.5102,18.6435,
+occupancy,test 3,1,Same as this week,78983,0.0485,7.3846,-0.2002,0.0000,
+occupancy,test 3,1,4-week average,78983,0.0484,7.3670,0.2531,0.2381,
+occupancy,test 3,1,LightGBM,78983,0.0422,6.4194,-0.3657,13.0708,
+occupancy,test 3,2,Same as this week,74605,0.0595,9.0424,-0.4136,0.0000,
+occupancy,test 3,2,4-week average,74605,0.0534,8.1116,0.1584,10.2940,
+occupancy,test 3,2,LightGBM,74605,0.0491,7.4600,-0.6659,17.5002,
+occupancy,test 3,4,Same as this week,65721,0.0651,9.9408,0.2546,0.0000,
+occupancy,test 3,4,4-week average,65721,0.0574,8.7591,0.8244,11.8872,
+occupancy,test 3,4,LightGBM,65721,0.0527,8.0344,-0.2235,19.1773,
+occupancy,validation 1,1,Same as this week,58337,0.0482,7.3222,-0.4956,0.0000,
+occupancy,validation 1,1,4-week average,58337,0.0480,7.2926,-0.3350,0.4048,
+occupancy,validation 1,1,LightGBM,58337,0.0425,6.4470,0.2943,11.9527,
+occupancy,validation 1,2,Same as this week,58327,0.0593,9.0101,-0.6137,0.0000,
+occupancy,validation 1,2,4-week average,58327,0.0531,8.0730,-0.3557,10.4006,
+occupancy,validation 1,2,LightGBM,58327,0.0501,7.6102,0.8954,15.5375,
+occupancy,validation 1,4,Same as this week,58300,0.0650,9.8802,-0.6943,0.0000,
+occupancy,validation 1,4,4-week average,58300,0.0572,8.6863,-0.3929,12.0831,
+occupancy,validation 1,4,LightGBM,58300,0.0552,8.3863,1.5894,15.1200,
+occupancy,validation 2,1,Same as this week,58504,0.0512,7.6752,-0.7840,0.0000,
+occupancy,validation 2,1,4-week average,58504,0.0518,7.7586,-0.7080,-1.0865,
+occupancy,validation 2,1,LightGBM,58504,0.0448,6.7051,-0.7555,12.6400,
+occupancy,validation 2,2,Same as this week,58440,0.0647,9.6524,-1.3389,0.0000,
+occupancy,validation 2,2,4-week average,58440,0.0583,8.7005,-1.1677,9.8613,
+occupancy,validation 2,2,LightGBM,58440,0.0534,7.9647,-0.5845,17.4843,
+occupancy,validation 2,4,Same as this week,58281,0.0716,10.6573,-1.6832,0.0000,
+occupancy,validation 2,4,4-week average,58281,0.0653,9.7154,-1.4922,8.8388,
+occupancy,validation 2,4,LightGBM,58281,0.0602,8.9566,0.1899,15.9585,
+occupancy,validation 3,1,Same as this week,57565,0.0481,7.2394,0.1805,0.0000,
+occupancy,validation 3,1,4-week average,57565,0.0485,7.2975,0.6094,-0.8022,
+occupancy,validation 3,1,LightGBM,57565,0.0426,6.4055,0.0886,11.5182,
+occupancy,validation 3,2,Same as this week,57476,0.0592,8.9457,0.5008,0.0000,
+occupancy,validation 3,2,4-week average,57476,0.0535,8.0783,1.0360,9.6963,
+occupancy,validation 3,2,LightGBM,57476,0.0500,7.5435,0.1916,15.6754,
+occupancy,validation 3,4,Same as this week,57376,0.0654,9.9298,1.0344,0.0000,
+occupancy,validation 3,4,4-week average,57376,0.0578,8.7774,1.6005,11.6053,
+occupancy,validation 3,4,LightGBM,57376,0.0546,8.2973,0.6839,16.4410,
+occupancy,validation 4,1,Same as this week,52815,0.0493,7.6847,-0.1654,0.0000,
+occupancy,validation 4,1,4-week average,52815,0.0485,7.5633,0.4905,1.5800,
+occupancy,validation 4,1,LightGBM,52815,0.0431,6.7222,0.3280,12.5248,
+occupancy,validation 4,2,Same as this week,48379,0.0602,9.3860,-0.1151,0.0000,
+occupancy,validation 4,2,4-week average,48379,0.0538,8.3899,0.6589,10.6125,
+occupancy,validation 4,2,LightGBM,48379,0.0502,7.8245,0.4285,16.6371,
+occupancy,validation 4,4,Same as this week,39516,0.0663,10.3675,0.3069,0.0000,
+occupancy,validation 4,4,4-week average,39516,0.0587,9.1803,1.2159,11.4515,
+occupancy,validation 4,4,LightGBM,39516,0.0553,8.6474,1.6182,16.5917,

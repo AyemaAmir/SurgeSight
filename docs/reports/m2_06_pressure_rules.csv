@@ -1,7 +1,7 @@
-pressure_rule,hospital_weeks,pressure_rate,cutoff,alerts,pressure_weeks,hits,precision,recall,f1,pr_auc,brier
-Beds at or above 85% (main),145444,0.2479,0.4638,35680,36058,31746,0.8897,0.8804,0.8851,0.9582,0.0410
-Beds at or above 80%,145444,0.3249,0.4289,47617,47262,42788,0.8986,0.9053,0.9019,0.9694,0.0457
-Beds at or above 90%,145444,0.1700,0.4317,24766,24721,21184,0.8554,0.8569,0.8561,0.9371,0.0350
-Top 10% of own history,144726,0.1462,0.2573,23989,21152,12312,0.5132,0.5821,0.5455,0.6101,0.0854
-Pressure in both of the next 2 weeks,137737,0.2190,0.4664,30160,30169,26523,0.8794,0.8791,0.8793,0.9499,0.0388
-ICU at or above 85%,78866,0.3160,0.4314,25560,24922,20908,0.8180,0.8389,0.8283,0.9114,0.0778
+h,pressure_rule,pressure_rate,precision,recall,pr_auc
+1,Beds at or above 85% (main),0.25,0.89,0.89,0.96
+1,Beds at or above 80%,0.33,0.9,0.9,0.97
+1,Beds at or above 90%,0.17,0.85,0.86,0.94
+1,Top 10% of own history,0.14,0.5,0.59,0.61
+1,Pressure in both of the next 2 weeks,0.22,0.88,0.87,0.95
+1,ICU at or above 85%,0.31,0.81,0.85,0.91

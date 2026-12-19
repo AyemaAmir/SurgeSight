@@ -218,7 +218,7 @@ def step_serving():
     from src.models import serving
     df = load_forecast_table(TABLE)
     predictions = {target: load_predictions(target) for target in TARGETS}
-    names = serving.hospital_names(paths.PROCESSED)
+    names = serving.hospital_names(paths.PROCESSED, paths.CLEANED)
     latest = serving.latest_forecasts(df, predictions, load_cutoffs(), names, log)
     keep = ["hospital_pk", "week", "target_week", "h", "actual", "last_value", "lightgbm", "low", "high"]
     chances = pd.read_parquet(paths.MODEL_OUTPUTS / "alert_chances.parquet").query("stage == 'test'")

@@ -7,7 +7,7 @@ hospital, and warn us before a hospital runs short of beds?
 | Module | What it does | Where |
 |---|---|---|
 | 1. Data engineering | Raw CSV to cleaned and model-ready Parquet layers, with Spark | `notebooks/01_M1_Data_Pipeline_AY.ipynb`, `src/clean`, `src/features` |
-| 2. Forecasting and early warning | Forecasts with ranges, pressure alerts, error analysis, files for the app | `src/models`, results in [docs/module2.md](docs/module2.md) |
+| 2. Forecasting and early warning | Forecasts with ranges, pressure alerts, error analysis, files for the app | `notebooks/02_M2_Forecasting_AY.ipynb`, `src/models`, results in [docs/module2.md](docs/module2.md) |
 | 3. App and presentation | Streamlit app on the serving layer | to do |
 
 ## Set up
@@ -24,6 +24,8 @@ On Google Colab, Java is already there: `pip install -r requirements.txt` is eno
 by itself once Drive is mounted.
 
 ## Run Module 2
+On Colab, open `notebooks/02_M2_Forecasting_AY.ipynb` and run it from the top. From a terminal:
+
 ```bash
 python -m src.models.run all                  # every step, in order
 python -m src.models.run scorecard figures    # or only the steps you name

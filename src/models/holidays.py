@@ -7,7 +7,7 @@ from pandas.tseries.holiday import USFederalHolidayCalendar
 from pyspark.sql import functions as F
 
 
-def holiday_weeks(first="2020-01-01", last="2026-01-01"):
+def holiday_weeks(first="2019-12-01", last="2026-01-01"):    # the data starts on 29 December 2019
     """{Sunday that starts the week: number of the holiday in it}. Weeks without one are left out."""
     days = USFederalHolidayCalendar().holidays(first, last, return_name=True)
     number = {name: i for i, name in enumerate(sorted(set(days)), 1)}

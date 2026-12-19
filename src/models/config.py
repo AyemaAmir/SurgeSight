@@ -4,6 +4,7 @@ import os
 
 SEED = 7
 CORES = max(1, min(8, os.cpu_count() or 1) - 2)   # leave two free: LightGBM crawls when it has to share a core
+CORES = int(os.environ.get("SURGESIGHT_CORES", CORES))   # Colab runs nothing else, so the notebook may use every core
 TARGETS = ("admissions", "occupancy")
 QUANTILES = (0.1, 0.5, 0.9)                  # low, middle, high; the middle one is the forecast
 COVERAGE_GOAL = QUANTILES[-1] - QUANTILES[0]  # the range should hold 80% of real values

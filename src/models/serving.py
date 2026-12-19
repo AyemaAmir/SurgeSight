@@ -54,16 +54,24 @@ def early_warning_list(latest):
     """Hospitals that are not full yet, most likely first."""
     quiet = latest[(latest["under_pressure_now"] == 0)].sort_values(["h", "pressure_chance"], ascending=[True, False])
     quiet = quiet.assign(rank=quiet.groupby("h").cumcount() + 1)
-    return quiet[["h", "rank", "hospital_pk", "hospital_name", "city", "state", "size_band", "occupancy_now",
+    return quiet[["h", "rank", "hospital_pk", "hospital_name", "city", "state", "latitude", "longitude", "size_band", "occupancy_now",
                   "occupancy_forecast", "occupancy_low", "occupancy_high", "pressure_chance", "alert", "target_week"]]
 
 
-def hospital_names(processed_path):
-    """The latest published name and city of every hospital."""
-    names = pd.read_parquet(processed_path, columns=["hospital_pk", "hospital_name", "city", "collection_week"])
+def hospital_names(processed_path, cleaned_path=None):
+    """The latest published name, address and city of every hospital, plus its map location from the Cleaned layer
+    (Module 1 turns the geocoded address into longitude and latitude)."""
+    names = pd.read_parquet(processed_path, columns=["hospital_pk", "hospital_name", "address", "city", "zip", "collection_week"])
     names["hospital_pk"] = names["hospital_pk"].astype(str)
-    return (names.sort_values("collection_week").drop_duplicates("hospital_pk", keep="last")
-                 .drop(columns="collection_week").reset_index(drop=True))
+    names = (names.sort_values("collection_week").drop_duplicates("hospital_pk", keep="last")
+                  .drop(columns="collection_week").reset_index(drop=True))
+    if cleaned_path is None:
+        return names
+    place = pd.read_parquet(cleaned_path, columns=["hospital_pk", "week", "longitude", "latitude"])
+    place["hospital_pk"] = place["hospital_pk"].astype(str)
+    place = (place.dropna(subset=["latitude", "longitude"]).sort_values("week")
+                  .drop_duplicates("hospital_pk", keep="last").drop(columns="week"))
+    return names.merge(place, on="hospital_pk", how="left")
 
 
 def area_by_week(df, predictions):

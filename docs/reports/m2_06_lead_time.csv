@@ -1,8 +1,8 @@
 measure,count,value,simple_rule
-"Alerts raised per week for quiet hospitals, all horizons",12793,387.6667,351.9091
-Fresh onsets in the test weeks,1709,1.0000,1.0000
-Alert raised 1 week(s) before,750,0.4389,0.3675
-Alert raised 2 week(s) before,692,0.4049,0.2639
-Alert raised 4 week(s) before,766,0.4482,0.3329
-Caught by at least one alert,1077,0.6302,0.5781
-Average weeks of warning when caught,1077,3.2693,2.9221
+"Alerts raised per week for quiet hospitals, all horizons",15707,373.9762,346.7143
+Fresh onsets in the test weeks,2096,1.0000,1.0000
+Alert raised 1 week(s) before,934,0.4456,0.3655
+Alert raised 2 week(s) before,767,0.3659,0.2653
+Alert raised 4 week(s) before,975,0.4652,0.3292
+Caught by at least one alert,1327,0.6331,0.5701
+Average weeks of warning when caught,1327,3.3014,2.9272
